@@ -1,0 +1,57 @@
+[project]
+name = "sgeobr"
+version = "0.1.0"
+description = "Geographic reference database for Brazil (OpenAddrBR data pipeline)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1.0",
+    "pyarrow>=17.0.0",
+    "rapidfuzz>=3.9.0",
+    "requests>=2.32.0",
+    "tqdm>=4.66.0",
+    "openpyxl>=3.1.0",
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.5.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["utils*", "pipelines*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501", "N999"]
+
+[tool.pyright]
+include = ["."]
+exclude = [
+    ".venv",
+    "**/__pycache__",
+]
+ignore = [
+    "experiments",
+    "scratch",
+]
+typeCheckingMode = "basic"
+reportOptionalSubscript = false
+reportOptionalMemberAccess = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+python_classes = ["Test*"]
+pythonpath = ["."]
+
+
+

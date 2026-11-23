@@ -1,0 +1,1116 @@
+{
+  "_descricao": "Catálogo Unificado de Títulos Toponímicos do Brasil (SGeoBR). Baseado no modelo de White-list Estrita: apenas correspondências explícitas e inequívocas são aceitas. Não utiliza pares proibidos redundantes nem listas negras. Todos os títulos canônicos são substantivos e patentes normalizados em maiúsculas, sem acentos e em forma por extenso.",
+  "abreviacoes_seguras": {
+    "ALM": "ALMIRANTE",
+    "ALMTE": "ALMIRANTE",
+    "ARQ": "ARQUITETO",
+    "BEL": "BACHAREL",
+    "BRIG": "BRIGADEIRO",
+    "CEL": "CORONEL",
+    "CMTE": "COMANDANTE",
+    "CON": "CONEGO",
+    "CRN": "CORONEL",
+    "DEP": "DEPUTADO",
+    "DES": "DESEMBARGADOR",
+    "DOUT": "DOUTOR",
+    "DR": "DOUTOR",
+    "DRA": "DOUTORA",
+    "DTO": "DOUTOR",
+    "DTR": "DOUTOR",
+    "EMB": "EMBAIXADOR",
+    "ENG": "ENGENHEIRO",
+    "ENGO": "ENGENHEIRO",
+    "GEN": "GENERAL",
+    "GOV": "GOVERNADOR",
+    "MAJ": "MAJOR",
+    "MAL": "MARECHAL",
+    "MONS": "MONSENHOR",
+    "PREF": "PREFEITO",
+    "PRES": "PRESIDENTE",
+    "PROF": "PROFESSOR",
+    "PROFA": "PROFESSORA",
+    "PROFR": "PROFESSOR",
+    "PRTE": "PRESIDENTE",
+    "PTE": "PRESIDENTE",
+    "REV": "REVERENDO",
+    "REVMO": "REVERENDISSIMO",
+    "SGT": "SARGENTO",
+    "STA": "SANTA",
+    "STO": "SANTO",
+    "SUBTEN": "SUBTENENTE",
+    "TEN": "TENENTE",
+    "TTE": "TENENTE",
+    "VER": "VEREADOR",
+    "VR": "VEREADOR"
+  },
+  "pares_genero": {
+    "ACADEMICO": "ACADEMICA",
+    "ADMINISTRADOR": "ADMINISTRADORA",
+    "ADVOGADO": "ADVOGADA",
+    "AGRICULTOR": "AGRICULTORA",
+    "ALUNO": "ALUNA",
+    "ARQUITETO": "ARQUITETA",
+    "ASSESSOR": "ASSESSORA",
+    "ATOR": "ATRIZ",
+    "AVIADOR": "AVIADORA",
+    "BANCARIO": "BANCARIA",
+    "BARAO": "BARONESA",
+    "BEATO": "BEATA",
+    "CABOCLO": "CABOCLA",
+    "CANTOR": "CANTORA",
+    "COMERCIARIO": "COMERCIARIA",
+    "COMISSARIO": "COMISSARIA",
+    "COMUNITARIO": "COMUNITARIA",
+    "CONDE": "CONDESSA",
+    "CONSELHEIRO": "CONSELHEIRA",
+    "CONTADOR": "CONTADORA",
+    "CORRETOR": "CORRETORA",
+    "CZAR": "CZARINA",
+    "DELEGADO": "DELEGADA",
+    "DEPUTADO": "DEPUTADA",
+    "DESEMBARGADOR": "DESEMBARGADORA",
+    "DIACONO": "DIACONISA",
+    "DIRETOR": "DIRETORA",
+    "DOGE": "DOGESA",
+    "DOUTOR": "DOUTORA",
+    "DRUIDA": "DRUIDISA",
+    "DUQUE": "DUQUESA",
+    "EDUCADOR": "EDUCADORA",
+    "EMBAIXADOR": "EMBAIXATRIZ",
+    "ENFERMEIRO": "ENFERMEIRA",
+    "ENGENHEIRO": "ENGENHEIRA",
+    "ESCRAVO": "ESCRAVA",
+    "ESCRITOR": "ESCRITORA",
+    "ESCRIVAO": "ESCRIVA",
+    "ESCULTOR": "ESCULTORA",
+    "EVANGELICO": "EVANGELICA",
+    "FARMACEUTICO": "FARMACEUTICA",
+    "FERROVIARIO": "FERROVIARIA",
+    "FOTOGRAFO": "FOTOGRAFA",
+    "FUNCIONARIO": "FUNCIONARIA",
+    "GOVERNADOR": "GOVERNADORA",
+    "HISTORIADOR": "HISTORIADORA",
+    "IMPERADOR": "IMPERATRIZ",
+    "INDIO": "INDIA",
+    "INSPETOR": "INSPETORA",
+    "JARDINEIRO": "JARDINEIRA",
+    "JUIZ": "JUIZA",
+    "LOCUTOR": "LOCUTORA",
+    "MAESTRO": "MAESTRINA",
+    "MARQUES": "MARQUESA",
+    "MEDICO": "MEDICA",
+    "MESTRE": "MESTRA",
+    "MINISTRO": "MINISTRA",
+    "MISSIONARIO": "MISSIONARIA",
+    "OPERARIO": "OPERARIA",
+    "PASTOR": "PASTORA",
+    "PESCADOR": "PESCADORA",
+    "PINTOR": "PINTORA",
+    "PIONEIRO": "PIONEIRA",
+    "POETA": "POETISA",
+    "PREFEITO": "PREFEITA",
+    "PRESIDENTE": "PRESIDENTA",
+    "PRINCIPE": "PRINCESA",
+    "PROCURADOR": "PROCURADORA",
+    "PROFESSOR": "PROFESSORA",
+    "PROFETA": "PROFETISA",
+    "PROMOTOR": "PROMOTORA",
+    "QUIMICO": "QUIMICA",
+    "REI": "RAINHA",
+    "REITOR": "REITORA",
+    "SACERDOTE": "SACERDOTISA",
+    "SANTO": "SANTA",
+    "SECRETARIO": "SECRETARIA",
+    "SENADOR": "SENADORA",
+    "SENHOR": "SENHORA",
+    "SINHO": "SINHA",
+    "SOCIOLOGO": "SOCIOLOGA",
+    "SULTAO": "SULTANA",
+    "TABELIAO": "TABELIA",
+    "UNIVERSITARIO": "UNIVERSITARIA",
+    "VEREADOR": "VEREADORA",
+    "VISCONDE": "VISCONDESSA",
+    "VOLUNTARIO": "VOLUNTARIA"
+  },
+  "titulos_compostos": {
+    "ARCEBISPO DOM": {
+      "aliases": [
+        "DOM ARCEBISPO"
+      ],
+      "componentes_validos": [
+        "ARCEBISPO",
+        "DOM"
+      ]
+    },
+    "BISPO DOM": {
+      "aliases": [
+        "DOM BISPO"
+      ],
+      "componentes_validos": [
+        "BISPO",
+        "DOM"
+      ]
+    },
+    "CABO POLICIA MILITAR": {
+      "aliases": [
+        "CB PM",
+        "CABO PM",
+        "CB POLICIA MILITAR"
+      ],
+      "componentes_validos": [
+        "CABO"
+      ]
+    },
+    "CAPITAO AVIADOR": {
+      "aliases": [
+        "CAP AVIADOR"
+      ],
+      "componentes_validos": [
+        "CAPITAO"
+      ]
+    },
+    "CAPITAO DE CORVETA": {
+      "aliases": [
+        "CAP CORVETA",
+        "CC"
+      ],
+      "componentes_validos": [
+        "CAPITAO"
+      ]
+    },
+    "CAPITAO DE FRAGATA": {
+      "aliases": [
+        "CAP FRAGATA",
+        "CF"
+      ],
+      "componentes_validos": [
+        "CAPITAO"
+      ]
+    },
+    "CAPITAO DE MAR E GUERRA": {
+      "aliases": [
+        "CAP MAR E GUERRA",
+        "CMG"
+      ],
+      "componentes_validos": [
+        "CAPITAO"
+      ]
+    },
+    "CAPITAO POLICIA MILITAR": {
+      "aliases": [
+        "CAP PM",
+        "CAPITAO PM",
+        "CAP POLICIA MILITAR"
+      ],
+      "componentes_validos": [
+        "CAPITAO"
+      ]
+    },
+    "CAPITAO TENENTE": {
+      "aliases": [
+        "CAP TEN",
+        "CAPITAO TEN"
+      ],
+      "componentes_validos": [
+        "CAPITAO",
+        "TENENTE"
+      ]
+    },
+    "CARDEAL DOM": {
+      "aliases": [
+        "DOM CARDEAL"
+      ],
+      "componentes_validos": [
+        "CARDEAL",
+        "DOM"
+      ]
+    },
+    "COMENDADOR DOUTOR": {
+      "aliases": [
+        "COMENDADOR DR"
+      ],
+      "componentes_validos": [
+        "COMENDADOR",
+        "DOUTOR"
+      ]
+    },
+    "CONTRA ALMIRANTE": {
+      "aliases": [
+        "CONTRA-ALMIRANTE",
+        "C ALM",
+        "CONTRA ALM"
+      ],
+      "componentes_validos": [
+        "ALMIRANTE"
+      ]
+    },
+    "CORONEL AVIADOR": {
+      "aliases": [
+        "CEL AVIADOR"
+      ],
+      "componentes_validos": [
+        "CORONEL"
+      ]
+    },
+    "CORONEL POLICIA MILITAR": {
+      "aliases": [
+        "CEL PM",
+        "CORONEL PM",
+        "CEL POLICIA MILITAR"
+      ],
+      "componentes_validos": [
+        "CORONEL"
+      ]
+    },
+    "DEPUTADO DOUTOR": {
+      "aliases": [
+        "DEP DR",
+        "DEPUTADO DR",
+        "DEP DOUTOR"
+      ],
+      "componentes_validos": [
+        "DEPUTADO",
+        "DOUTOR"
+      ]
+    },
+    "ENGENHEIRO AGRONOMO": {
+      "aliases": [
+        "ENG AGRONOMO"
+      ],
+      "componentes_validos": [
+        "ENGENHEIRO"
+      ]
+    },
+    "ENGENHEIRO ARQUITETO": {
+      "aliases": [
+        "ENG ARQ",
+        "ENG ARQUITETO"
+      ],
+      "componentes_validos": [
+        "ENGENHEIRO",
+        "ARQUITETO"
+      ]
+    },
+    "EX COMBATENTE": {
+      "aliases": [
+        "EX-COMBATENTE",
+        "EXCOMBATENTE"
+      ],
+      "componentes_validos": []
+    },
+    "GOVERNADOR DOUTOR": {
+      "aliases": [
+        "GOV DR",
+        "GOVERNADOR DR",
+        "GOV DOUTOR"
+      ],
+      "componentes_validos": [
+        "GOVERNADOR",
+        "DOUTOR"
+      ]
+    },
+    "INFANTE DOM": {
+      "aliases": [
+        "DOM INFANTE"
+      ],
+      "componentes_validos": [
+        "INFANTE",
+        "DOM"
+      ]
+    },
+    "MAJOR AVIADOR": {
+      "aliases": [
+        "MAJ AVIADOR"
+      ],
+      "componentes_validos": [
+        "MAJOR"
+      ]
+    },
+    "MAJOR BRIGADEIRO": {
+      "aliases": [
+        "MAJ BRIG",
+        "MAJOR BRIG"
+      ],
+      "componentes_validos": [
+        "BRIGADEIRO",
+        "MAJOR"
+      ]
+    },
+    "MONSENHOR DOUTOR": {
+      "aliases": [
+        "MONS DR",
+        "MONSENHOR DR"
+      ],
+      "componentes_validos": [
+        "MONSENHOR",
+        "DOUTOR"
+      ]
+    },
+    "NOSSA SENHORA": {
+      "aliases": [
+        "NSA SRA",
+        "N SRA",
+        "NSA SENHORA"
+      ],
+      "componentes_validos": []
+    },
+    "NOSSO SENHOR": {
+      "aliases": [
+        "N SR",
+        "NOSSO SR"
+      ],
+      "componentes_validos": []
+    },
+    "PREFEITO DOUTOR": {
+      "aliases": [
+        "PREF DR",
+        "PREFEITO DR",
+        "PREF DOUTOR"
+      ],
+      "componentes_validos": [
+        "PREFEITO",
+        "DOUTOR"
+      ]
+    },
+    "PRESIDENTE GENERAL": {
+      "aliases": [
+        "PRES GEN",
+        "PRES GENERAL",
+        "PRESIDENTE GEN"
+      ],
+      "componentes_validos": [
+        "PRESIDENTE",
+        "GENERAL"
+      ]
+    },
+    "PRESIDENTE MARECHAL": {
+      "aliases": [
+        "PRES MAL",
+        "PRES MARECHAL",
+        "PRESIDENTE MAL"
+      ],
+      "componentes_validos": [
+        "PRESIDENTE",
+        "MARECHAL"
+      ]
+    },
+    "PRIMEIRO SARGENTO": {
+      "aliases": [
+        "1 SARGENTO",
+        "1 SGT",
+        "1O SARGENTO",
+        "1O SGT",
+        "1º SARGENTO",
+        "1º SGT"
+      ],
+      "componentes_validos": [
+        "SARGENTO"
+      ]
+    },
+    "PRIMEIRO TENENTE": {
+      "aliases": [
+        "1 TENENTE",
+        "1 TEN",
+        "1O TENENTE",
+        "1O TEN",
+        "1º TENENTE",
+        "1º TEN",
+        "1-TEN"
+      ],
+      "componentes_validos": [
+        "TENENTE"
+      ]
+    },
+    "PRINCIPE DOM": {
+      "aliases": [
+        "DOM PRINCIPE"
+      ],
+      "componentes_validos": [
+        "PRINCIPE",
+        "DOM"
+      ]
+    },
+    "PROFESSOR DOUTOR": {
+      "aliases": [
+        "PROF DR",
+        "PROF DOUTOR",
+        "PROFESSOR DR",
+        "PROF DTO"
+      ],
+      "componentes_validos": [
+        "PROFESSOR",
+        "DOUTOR"
+      ]
+    },
+    "PROFESSORA DOUTORA": {
+      "aliases": [
+        "PROFA DRA",
+        "PROFA DOUTORA",
+        "PROFESSORA DRA"
+      ],
+      "componentes_validos": [
+        "PROFESSORA",
+        "DOUTORA"
+      ]
+    },
+    "SARGENTO POLICIA MILITAR": {
+      "aliases": [
+        "SGT PM",
+        "SARGENTO PM",
+        "SGT POLICIA MILITAR"
+      ],
+      "componentes_validos": [
+        "SARGENTO"
+      ]
+    },
+    "SEGUNDO SARGENTO": {
+      "aliases": [
+        "2 SARGENTO",
+        "2 SGT",
+        "2O SARGENTO",
+        "2O SGT",
+        "2º SARGENTO",
+        "2º SGT"
+      ],
+      "componentes_validos": [
+        "SARGENTO"
+      ]
+    },
+    "SEGUNDO TENENTE": {
+      "aliases": [
+        "2 TENENTE",
+        "2 TEN",
+        "2O TENENTE",
+        "2O TEN",
+        "2º TENENTE",
+        "2º TEN",
+        "2-TEN"
+      ],
+      "componentes_validos": [
+        "TENENTE"
+      ]
+    },
+    "SOLDADO POLICIA MILITAR": {
+      "aliases": [
+        "SD PM",
+        "SOLDADO PM",
+        "SD POLICIA MILITAR"
+      ],
+      "componentes_validos": [
+        "SOLDADO"
+      ]
+    },
+    "TENENTE AVIADOR": {
+      "aliases": [
+        "TEN AVIADOR"
+      ],
+      "componentes_validos": [
+        "TENENTE"
+      ]
+    },
+    "TENENTE BRIGADEIRO": {
+      "aliases": [
+        "TEN BRIG",
+        "TENENTE BRIG"
+      ],
+      "componentes_validos": [
+        "BRIGADEIRO",
+        "TENENTE"
+      ]
+    },
+    "TENENTE CORONEL": {
+      "aliases": [
+        "TEN CEL",
+        "TENENTE CEL",
+        "TEN CORONEL",
+        "TTE CEL"
+      ],
+      "componentes_validos": [
+        "CORONEL",
+        "TENENTE"
+      ]
+    },
+    "TENENTE POLICIA MILITAR": {
+      "aliases": [
+        "TEN PM",
+        "TENENTE PM",
+        "TEN POLICIA MILITAR"
+      ],
+      "componentes_validos": [
+        "TENENTE"
+      ]
+    },
+    "TERCEIRO SARGENTO": {
+      "aliases": [
+        "3 SARGENTO",
+        "3 SGT",
+        "3O SARGENTO",
+        "3O SGT",
+        "3º SARGENTO",
+        "3º SGT"
+      ],
+      "componentes_validos": [
+        "SARGENTO"
+      ]
+    },
+    "VEREADOR DOUTOR": {
+      "aliases": [
+        "VER DR",
+        "VEREADOR DR",
+        "VER DOUTOR"
+      ],
+      "componentes_validos": [
+        "VEREADOR",
+        "DOUTOR"
+      ]
+    },
+    "VICE ALMIRANTE": {
+      "aliases": [
+        "VICE-ALMIRANTE",
+        "V ALM",
+        "VICE ALM"
+      ],
+      "componentes_validos": [
+        "ALMIRANTE"
+      ]
+    },
+    "VICE PREFEITO": {
+      "aliases": [
+        "VICE-PREFEITO"
+      ],
+      "componentes_validos": [
+        "PREFEITO"
+      ]
+    },
+    "VICE PRESIDENTE": {
+      "aliases": [
+        "VICE-PRESIDENTE"
+      ],
+      "componentes_validos": [
+        "PRESIDENTE"
+      ]
+    }
+  },
+  "tokens_ambiguos_bloqueados": {
+    "CAP": "Colide com siglas de rodovias municipais e estradas em Minas Gerais (CAP 106). Não expandir para Capitão.",
+    "CB": "No CNEFE indica códigos de lote e quadra (Rua CB 1, Rua CB 2). Não expandir para Cabo.",
+    "D": "Letras de identificação de quadras e lotes (Rua D, Rua D 1). Não expandir para Dom ou Dona.",
+    "DEL": "Preposição românica/espanhola/italiana del (Alameda Del Bosque, Rua Del Sol). Não expandir para Delegado.",
+    "GV": "Códigos cadastrais de setor ou gleba (GV 1, GV 2). Não expandir para Governador Valadares.",
+    "MAR": "Mais de 95% das ocorrências são o substantivo hidrográfico Mar (Mar Vermelho, Mar Azul). Não expandir para Marechal.",
+    "MIN": "Topônimo geográfico Mina (Estrada Min do Paredão). Não expandir para Ministro.",
+    "PE": "Mais de 90% das ocorrências são 'Pé' (Pé da Serra, Pé do Morro) ou Rodovia Estadual de Pernambuco (PE-090). Não expandir para Padre.",
+    "PR": "Mais de 95% das ocorrências com número são Rodovias do Paraná (PR-151, PR-218). Não expandir para Pastor.",
+    "SD": "Abreviação de Sem Denominação (S/D) em cadastros municipais. Não expandir para Soldado.",
+    "SEN": "Erros de digitação de recenseadores para SEM DENOMINACAO (SEN DENOMINACAO) e SEM NOME. Não expandir para Senador."
+  },
+  "todos_titulos_canonicos": [
+    "ABADE",
+    "ABADESSA",
+    "ABOLICIONISTA",
+    "ACADEMICA",
+    "ACADEMICO",
+    "ADMINISTRADOR",
+    "ADMINISTRADORA",
+    "ADMONITOR",
+    "ADVOGADA",
+    "ADVOGADO",
+    "AERONAUTA",
+    "AGENTE",
+    "AGRICULTOR",
+    "AGRICULTORA",
+    "AGRIMENSOR",
+    "AGRONOMO",
+    "AGROPECUARISTA",
+    "AJUDANTE",
+    "ALCAIDE",
+    "ALCAIDESSA",
+    "ALFAIATE",
+    "ALFAQUI",
+    "ALFERES",
+    "ALMIRANTE",
+    "ALMOCREVE",
+    "ALUNA",
+    "ALUNO",
+    "ANCIA",
+    "ANCIAO",
+    "ANJO",
+    "ANTISTE",
+    "ANTROPOLOGO",
+    "APOSTOLO",
+    "APRESENTADOR",
+    "ARABI",
+    "ARCANJO",
+    "ARCEBISPO",
+    "ARCEBISPO DOM",
+    "ARCIPRESTE",
+    "ARQUITETA",
+    "ARQUITETO",
+    "ARTESAO",
+    "ARTIFICE",
+    "ARTISTA",
+    "ASPIRANTE",
+    "ASSESSOR",
+    "ASSESSORA",
+    "ASTRONOMO",
+    "ATLETA",
+    "ATOR",
+    "ATRIZ",
+    "AVIADOR",
+    "AVIADORA",
+    "BACHAREL",
+    "BALCONISTA",
+    "BANCARIA",
+    "BANCARIO",
+    "BANDEIRANTE",
+    "BANDEIRANTES",
+    "BARAO",
+    "BARONESA",
+    "BEATA",
+    "BEATO",
+    "BENEMERITO",
+    "BENFEITOR",
+    "BISPO",
+    "BISPO DOM",
+    "BOMBEIRO",
+    "BONZO",
+    "BOTO",
+    "BRIGADEIRO",
+    "CABO",
+    "CABO POLICIA MILITAR",
+    "CABOCLA",
+    "CABOCLO",
+    "CACADOR",
+    "CACIQUE",
+    "CADETE",
+    "CAMARISTA",
+    "CAMINHONEIRO",
+    "CANONISA",
+    "CANTOR",
+    "CANTORA",
+    "CAPATAZ",
+    "CAPELAO",
+    "CAPITAO",
+    "CAPITAO AVIADOR",
+    "CAPITAO DE CORVETA",
+    "CAPITAO DE FRAGATA",
+    "CAPITAO DE MAR E GUERRA",
+    "CAPITAO POLICIA MILITAR",
+    "CAPITAO TENENTE",
+    "CARCEREIRO",
+    "CARDEAL",
+    "CARDEAL DOM",
+    "CARMELITA",
+    "CARNAVALESCO",
+    "CARPINTEIRO",
+    "CARRETEIRO",
+    "CARTEIRO",
+    "CARTUNISTA",
+    "CATEQUISTA",
+    "CAVALHEIRO",
+    "CERAMISTA",
+    "CHANCELER",
+    "CHEFE",
+    "CIDADAO",
+    "CIENTISTA",
+    "CINEASTA",
+    "CIRURGIAO",
+    "COLETOR",
+    "COLONIZADOR",
+    "COLUNISTA",
+    "COMANDANTE",
+    "COMBATENTE",
+    "COMEDIANTE",
+    "COMENDADEIRA",
+    "COMENDADOR",
+    "COMENDADOR DOUTOR",
+    "COMERCIANTE",
+    "COMERCIARIA",
+    "COMERCIARIO",
+    "COMISSARIA",
+    "COMISSARIO",
+    "COMODORO",
+    "COMPOSITOR",
+    "COMUNITARIA",
+    "COMUNITARIO",
+    "CONDE",
+    "CONDESSA",
+    "CONEGO",
+    "CONFRADE",
+    "CONSELHEIRA",
+    "CONSELHEIRO",
+    "CONSTRUTOR",
+    "CONSUL",
+    "CONSULESA",
+    "CONSULTORA",
+    "CONTABILISTA",
+    "CONTADOR",
+    "CONTADORA",
+    "CONTRA ALMIRANTE",
+    "CORNETEIRO",
+    "CORONEL",
+    "CORONEL AVIADOR",
+    "CORONEL POLICIA MILITAR",
+    "CORREDOR",
+    "CORRETOR",
+    "CORRETORA",
+    "COSTUREIRA",
+    "CRONISTA",
+    "CURA",
+    "CZAR",
+    "CZARINA",
+    "DEAO",
+    "DELEGADA",
+    "DELEGADO",
+    "DENTISTA",
+    "DEPUTADA",
+    "DEPUTADO",
+    "DEPUTADO DOUTOR",
+    "DESBRAVADOR",
+    "DESEMBARGADOR",
+    "DESEMBARGADORA",
+    "DESENHISTA",
+    "DESPACHANTE",
+    "DESPORTISTA",
+    "DETETIVE",
+    "DIACONISA",
+    "DIACONO",
+    "DICIONARISTA",
+    "DIPLOMATA",
+    "DIRETOR",
+    "DIRETORA",
+    "DOGE",
+    "DOGESA",
+    "DOM",
+    "DOMESTICA",
+    "DOMINICANO",
+    "DONA",
+    "DOUTOR",
+    "DOUTORA",
+    "DRUIDA",
+    "DRUIDISA",
+    "DUQUE",
+    "DUQUESA",
+    "ECOLOGISTA",
+    "ECONOMISTA",
+    "EDUCADOR",
+    "EDUCADORA",
+    "ELETRICISTA",
+    "EMANCIPADOR",
+    "EMBAIXADOR",
+    "EMBAIXATRIZ",
+    "EMPRESARIO",
+    "ENFERMEIRA",
+    "ENFERMEIRO",
+    "ENGENHEIRA",
+    "ENGENHEIRO",
+    "ENGENHEIRO AGRONOMO",
+    "ENGENHEIRO ARQUITETO",
+    "ESCOTEIRO",
+    "ESCRAVA",
+    "ESCRAVO",
+    "ESCREVENTE",
+    "ESCRITOR",
+    "ESCRITORA",
+    "ESCRIVA",
+    "ESCRIVAO",
+    "ESCULTOR",
+    "ESCULTORA",
+    "ESPORTISTA",
+    "ESTIVADOR",
+    "ESTUDANTE",
+    "EVANGELICA",
+    "EVANGELICO",
+    "EVANGELISTA",
+    "EVANGELIZADOR",
+    "EX COMBATENTE",
+    "EXPEDICIONARIO",
+    "EXPEDICIONARIOS",
+    "FARMACEUTICA",
+    "FARMACEUTICO",
+    "FEIRANTE",
+    "FERROVIARIA",
+    "FERROVIARIO",
+    "FILANTROPO",
+    "FILOSOFO",
+    "FISCAL",
+    "FISICO",
+    "FOLCLORISTA",
+    "FOTOGRAFA",
+    "FOTOGRAFO",
+    "FRADE",
+    "FREI",
+    "FREIRA",
+    "FREIRE",
+    "FUNCIONARIA",
+    "FUNCIONARIO",
+    "FUNDADOR",
+    "FURRIEL",
+    "GARCON",
+    "GENERAL",
+    "GENERALISSIMO",
+    "GEOGRAFO",
+    "GOVERNADOR",
+    "GOVERNADOR DOUTOR",
+    "GOVERNADORA",
+    "GRAFICO",
+    "GRAO",
+    "GRUMETE",
+    "GUARDA",
+    "GUERREIRO",
+    "GUIA",
+    "HEROINA",
+    "HISTORIADOR",
+    "HISTORIADORA",
+    "IMIGRANTE",
+    "IMIGRANTES",
+    "IMPERADOR",
+    "IMPERATRIZ",
+    "INDIA",
+    "INDIO",
+    "INDUSTRIAL",
+    "INDUSTRIARIO",
+    "INFANTE",
+    "INFANTE DOM",
+    "INSPETOR",
+    "INSPETORA",
+    "INTENDENTE",
+    "INTERVENTOR",
+    "INVESTIGADOR",
+    "IRMA",
+    "IRMAO",
+    "IRMAOS",
+    "IRMAS",
+    "JANGADEIRO",
+    "JARDINEIRA",
+    "JARDINEIRO",
+    "JESUITA",
+    "JORNALISTA",
+    "JUIZ",
+    "JUIZA",
+    "JURISTA",
+    "LABORATORISTA",
+    "LAVRADOR",
+    "LEGIONARIO",
+    "LEILOEIRO",
+    "LIBERTADOR",
+    "LIVREIRO",
+    "LOCUTOR",
+    "LOCUTORA",
+    "LORD",
+    "LORDE",
+    "MADAME",
+    "MADRE",
+    "MADRINHEIRO",
+    "MAESTRINA",
+    "MAESTRO",
+    "MAGISTRADO",
+    "MAJOR",
+    "MAJOR AVIADOR",
+    "MAJOR BRIGADEIRO",
+    "MAQUINISTA",
+    "MARAJA",
+    "MARCENEIRO",
+    "MARCHANTE",
+    "MARECHAL",
+    "MARINHEIRO",
+    "MARITIMO",
+    "MARQUES",
+    "MARQUESA",
+    "MARUJO",
+    "MECANICO",
+    "MEDICA",
+    "MEDICO",
+    "MEDIUM",
+    "MENSAGEIRO",
+    "MESTRA",
+    "MESTRE",
+    "METALURGICO",
+    "MILITAR",
+    "MINISTRA",
+    "MINISTRO",
+    "MISS",
+    "MISSIONARIA",
+    "MISSIONARIO",
+    "MISTER",
+    "MONGE",
+    "MONSENHOR",
+    "MONSENHOR DOUTOR",
+    "MONSIEUR",
+    "MOTORISTA",
+    "MUSICISTA",
+    "MUSICO",
+    "NATURALISTA",
+    "NAVEGADOR",
+    "NOSSA SENHORA",
+    "NOSSO SENHOR",
+    "NUNCIO",
+    "OFICIAL",
+    "OPERARIA",
+    "OPERARIO",
+    "ORADOR",
+    "ORGANISTA",
+    "OUVIDOR",
+    "PADRE",
+    "PADRES",
+    "PADROEIRO",
+    "PAISAGISTA",
+    "PAPA",
+    "PAROCO",
+    "PARTEIRA",
+    "PASTOR",
+    "PASTORA",
+    "PATRIARCA",
+    "PATRULHEIRO",
+    "PEDREIRO",
+    "PERITO",
+    "PESCADOR",
+    "PESCADORA",
+    "PIANISTA",
+    "PILOTO",
+    "PINTOR",
+    "PINTORA",
+    "PIONEIRA",
+    "PIONEIRO",
+    "POCEIRO",
+    "POETA",
+    "POETISA",
+    "POLICIAL",
+    "PORTUARIO",
+    "PRACA",
+    "PRACINHA",
+    "PREFEITA",
+    "PREFEITO",
+    "PREFEITO DOUTOR",
+    "PRESBITERO",
+    "PRESIDENTA",
+    "PRESIDENTE",
+    "PRESIDENTE GENERAL",
+    "PRESIDENTE MARECHAL",
+    "PRIMEIRO SARGENTO",
+    "PRIMEIRO TENENTE",
+    "PRINCESA",
+    "PRINCIPE",
+    "PRINCIPE DOM",
+    "PRIOR",
+    "PROCURADOR",
+    "PROCURADORA",
+    "PROFESSOR",
+    "PROFESSOR DOUTOR",
+    "PROFESSORA",
+    "PROFESSORA DOUTORA",
+    "PROFETA",
+    "PROFETISA",
+    "PROMOTOR",
+    "PROMOTORA",
+    "PROVEDOR",
+    "PSICOLOGA",
+    "PUBLICITARIO",
+    "QUIMICA",
+    "QUIMICO",
+    "RABI",
+    "RABINO",
+    "RADIALISTA",
+    "RADIOTELEGRAFISTA",
+    "RAINHA",
+    "RAJA",
+    "REGENTE",
+    "REI",
+    "REITOR",
+    "REITORA",
+    "REMADOR",
+    "REPORTER",
+    "REVERENDISSIMO",
+    "REVERENDO",
+    "SACERDOTE",
+    "SACERDOTISA",
+    "SACRISTAO",
+    "SANFONEIRO",
+    "SANTA",
+    "SANTO",
+    "SAO",
+    "SAPATEIRO",
+    "SARGENTO",
+    "SARGENTO POLICIA MILITAR",
+    "SECRETARIA",
+    "SECRETARIO",
+    "SEGUNDO SARGENTO",
+    "SEGUNDO TENENTE",
+    "SEMINARISTA",
+    "SENADOR",
+    "SENADORA",
+    "SENHOR",
+    "SENHORA",
+    "SENHORIA",
+    "SENHORINHA",
+    "SENHORITA",
+    "SERESTEIRO",
+    "SERINGUEIRO",
+    "SERRALHEIRO",
+    "SERTANISTA",
+    "SERVENTUARIO",
+    "SERVIDOR",
+    "SEU",
+    "SINDICALISTA",
+    "SINHA",
+    "SINHO",
+    "SIR",
+    "SOCIOLOGA",
+    "SOCIOLOGO",
+    "SOLDADO",
+    "SOLDADO POLICIA MILITAR",
+    "SOROR",
+    "SUBOFICIAL",
+    "SUBTENENTE",
+    "SULTANA",
+    "SULTAO",
+    "SUPERVISOR",
+    "TABELIA",
+    "TABELIAO",
+    "TABELIOA",
+    "TAIFEIRO",
+    "TAXISTA",
+    "TEATROLOGO",
+    "TECNICO",
+    "TELEGRAFISTA",
+    "TENENTE",
+    "TENENTE AVIADOR",
+    "TENENTE BRIGADEIRO",
+    "TENENTE CORONEL",
+    "TENENTE POLICIA MILITAR",
+    "TENISTA",
+    "TENOR",
+    "TERCEIRO SARGENTO",
+    "TIPOGRAFO",
+    "TOPOGRAFO",
+    "TRABALHADOR",
+    "TRADICIONALISTA",
+    "TROVADOR",
+    "UNIVERSITARIA",
+    "UNIVERSITARIO",
+    "VAQUEIRO",
+    "VENERAVEL",
+    "VEREADOR",
+    "VEREADOR DOUTOR",
+    "VEREADORA",
+    "VETERANO",
+    "VETERINARIO",
+    "VICE ALMIRANTE",
+    "VICE PREFEITO",
+    "VICE PRESIDENTE",
+    "VICENTINO",
+    "VIGARIO",
+    "VIGIA",
+    "VIGILANTE",
+    "VIOLEIRO",
+    "VIOLINISTA",
+    "VIOLONISTA",
+    "VIRGEM",
+    "VISCONDE",
+    "VISCONDESSA",
+    "VIUVA",
+    "VOLUNTARIA",
+    "VOLUNTARIO",
+    "VOLUNTARIOS"
+  ]
+}

@@ -1,0 +1,245 @@
+[
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/11_RO.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "11_RO.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/12_AC.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "12_AC.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/13_AM.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "13_AM.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/14_RR.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "14_RR.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/15_PA.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "15_PA.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/16_AP.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "16_AP.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/17_TO.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "17_TO.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/21_MA.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "21_MA.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/22_PI.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "22_PI.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/23_CE.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "23_CE.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/24_RN.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "24_RN.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/25_PB.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "25_PB.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/26_PE.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "26_PE.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/27_AL.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "27_AL.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/28_SE.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "28_SE.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/29_BA.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "29_BA.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/31_MG.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "31_MG.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/32_ES.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "32_ES.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/33_RJ.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "33_RJ.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/35_SP.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "35_SP.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/41_PR.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "41_PR.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/42_SC.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "42_SC.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/43_RS.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "43_RS.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/50_MS.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "50_MS.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/51_MT.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "51_MT.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/52_GO.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "52_GO.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  },
+  {
+    "source": "IBGE",
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/53_DF.zip",
+    "process": "zip",
+    "check_before_dl": "yes",
+    "file_name_final": "53_DF.csv",
+    "file_name_process": "*",
+    "obs": "endereços coletados pelo IBGE a partir do CNEFE durante Censo Demográfico de 2022."
+  }
+]

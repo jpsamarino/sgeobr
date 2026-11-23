@@ -48,6 +48,11 @@ coverage.xml
 *.cover
 *.py.cover
 .hypothesis/
+experiments/audit_samples/*.jsonl
+experiments/audit_samples/*.txt
+experiments/audit_samples/*.json
+experiments/audit_samples/*.py
+!experiments/audit_samples/generate_audit_samples.py
 .pytest_cache/
 cover/
 
@@ -216,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# sgeobr data & heavy artifacts
+data/
+experiments/
+*.duckdb
+*.duckdb.wal
+*.db
+*.db-journal
+*.usearch
+*.tar.zst
+*.parquet
+*.csv
+.superpowers/
+scratch/

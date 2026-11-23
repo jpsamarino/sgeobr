@@ -1,0 +1,2157 @@
+{
+  "_metadata": {
+    "descricao": "Catalogo Declarativo de Equivalencias Toponimicas e Sinonimos Postais do Brasil e Distrito Federal (SGeoBR).",
+    "versao": "2.1.0",
+    "padrao_normalizacao": "ASCII Maiusculo sem Acentos",
+    "diretrizes_curadoria": "Apenas abreviacoes e variantes com identidade matematica e geografica inequivoca sao registradas. Termos ambiguos (ex: ST, P, EST, PQ, PE, MAR, SEN, D, MAL, COL, VL, RES, JD, CH, MOD, TR) sao estritamente bloqueados contra expansao cega global.",
+    "total_conceitos_estimados": 380
+  },
+  "tipo": {
+    "RUA": [
+      "R",
+      "R.",
+      "RUA",
+      "RUAS"
+    ],
+    "AVENIDA": [
+      "AV",
+      "AV.",
+      "AVD",
+      "AVD.",
+      "AVDA",
+      "AVDA.",
+      "AVENIDA",
+      "AVENIDAS"
+    ],
+    "TRAVESSA": [
+      "TR",
+      "TR.",
+      "TV",
+      "TV.",
+      "TRAV",
+      "TRAV.",
+      "TRV",
+      "TRV.",
+      "TRAVESSA",
+      "TRAVESSAS"
+    ],
+    "ALAMEDA": [
+      "AL",
+      "AL.",
+      "ALAMEDA",
+      "ALAMEDAS"
+    ],
+    "PRACA": [
+      "PC",
+      "PC.",
+      "PCA",
+      "PCA.",
+      "PRC",
+      "PRC.",
+      "PRACA",
+      "PRACAS"
+    ],
+    "VIADUTO": [
+      "VD",
+      "VD.",
+      "VDT",
+      "VDT.",
+      "VIAD",
+      "VIAD.",
+      "VIADUTO",
+      "VIADUTOS"
+    ],
+    "PASSARELA": [
+      "PAS",
+      "PAS.",
+      "PSL",
+      "PSL.",
+      "PASSARELA",
+      "PASSARELAS"
+    ],
+    "BECO": [
+      "BC",
+      "BC.",
+      "BCO",
+      "BCO.",
+      "BECO",
+      "BECOS"
+    ],
+    "VIELA": [
+      "VLA",
+      "VLA.",
+      "VIELA",
+      "VIELAS"
+    ],
+    "LADEIRA": [
+      "LAD",
+      "LAD.",
+      "LDR",
+      "LADEIRA",
+      "LADEIRAS"
+    ],
+    "LARGO": [
+      "LG",
+      "LG.",
+      "LRG",
+      "LRG.",
+      "LARGO",
+      "LARGOS"
+    ],
+    "ESCADARIA": [
+      "ESC",
+      "ESC.",
+      "ESCD",
+      "ESCADARIA",
+      "ESCADARIAS",
+      "ESCADA",
+      "ESCADAS",
+      "ESCADAO",
+      "ESCADOES",
+      "ESCADINHA"
+    ],
+    "PASSAGEM": [
+      "PSG",
+      "PSG.",
+      "PASG",
+      "PASSAGEM",
+      "PASSAGENS"
+    ],
+    "BOULEVARD": [
+      "BVD",
+      "BVD.",
+      "BLVD",
+      "BLVD.",
+      "BOULEVARD",
+      "BOULEVARDS",
+      "BULEVAR",
+      "BULEVARES"
+    ],
+    "ROTATORIA": [
+      "ROT",
+      "ROT.",
+      "RTT",
+      "ROTATORIA",
+      "ROTATORIAS",
+      "ROTULA",
+      "ROTULAS"
+    ],
+    "RUELA": [
+      "RLA",
+      "RLA.",
+      "RUELA",
+      "RUELAS"
+    ],
+    "CALCADAO": [
+      "CLC",
+      "CALCADAO",
+      "CALCADOES",
+      "CALCADA",
+      "CALCADAS"
+    ],
+    "PASSEIO": [
+      "PASSEIO",
+      "PASSEIOS"
+    ],
+    "VIA": [
+      "VIA",
+      "VIAS",
+      "VIA DE PEDESTRE",
+      "VIA COLETORA",
+      "VIA LOCAL",
+      "VIA EXPRESSA"
+    ],
+    "CORREDOR": [
+      "CRR",
+      "CORREDOR",
+      "CORREDORES"
+    ],
+    "ESPLANADA": [
+      "ESPL",
+      "ESPLANADA",
+      "ESPLANADAS"
+    ],
+    "GALERIA": [
+      "GLR",
+      "GALERIA",
+      "GALERIAS"
+    ],
+    "JARDINETE": [
+      "JDT",
+      "JARDINETE",
+      "JARDINETES"
+    ],
+    "TRINCHEIRA": [
+      "TRN",
+      "TRINCHEIRA",
+      "TRINCHEIRAS"
+    ],
+    "CICLOVIA": [
+      "CICL",
+      "CICLOVIA",
+      "CICLOVIAS"
+    ],
+    "TUNEL": [
+      "TUN",
+      "TUN.",
+      "TUNEL",
+      "TUNEIS"
+    ],
+    "ELEVADO": [
+      "ELEV",
+      "ELEV.",
+      "ELEVADO",
+      "ELEVADOS"
+    ],
+    "RODOVIA": [
+      "ROD",
+      "ROD.",
+      "RDV",
+      "RDV.",
+      "RODOVIA",
+      "RODOVIAS"
+    ],
+    "ESTRADA": [
+      "ESTR",
+      "ESTR.",
+      "ESTRADA",
+      "ESTRADAS"
+    ],
+    "ESTRADA MUNICIPAL": [
+      "EM",
+      "EM.",
+      "ESTR MUNICIPAL",
+      "ESTR. MUNICIPAL",
+      "ESTRADA MUNICIPAL",
+      "ESTRADAS MUNICIPAIS"
+    ],
+    "VICINAL": [
+      "VIC",
+      "VIC.",
+      "VICINAL",
+      "VICINAIS",
+      "ESTRADA VICINAL",
+      "ESTRADAS VICINAIS"
+    ],
+    "LINHA": [
+      "LNH",
+      "LNH.",
+      "LINHA",
+      "LINHAS"
+    ],
+    "TRAVESSAO": [
+      "TVS",
+      "TRAVESSAO",
+      "TRAVESSOES"
+    ],
+    "RAMAL": [
+      "RML",
+      "RML.",
+      "RAM",
+      "RAM.",
+      "RAMAL",
+      "RAMAIS"
+    ],
+    "PICADA": [
+      "PICADA",
+      "PICADAS"
+    ],
+    "FOLHA": [
+      "FL",
+      "FL.",
+      "FLH",
+      "FLH.",
+      "FOLHA",
+      "FOLHAS"
+    ],
+    "AGROVILA": [
+      "AGV",
+      "AGV.",
+      "AGROVILA",
+      "AGROVILAS"
+    ],
+    "GLEBA": [
+      "GLB",
+      "GLB.",
+      "GLEBA",
+      "GLEBAS"
+    ],
+    "CHACARA": [
+      "CHAC",
+      "CHAC.",
+      "CHC",
+      "CHC.",
+      "CHACARA",
+      "CHACARAS"
+    ],
+    "FAZENDA": [
+      "FAZ",
+      "FAZ.",
+      "FZD",
+      "FAZENDA",
+      "FAZENDAS"
+    ],
+    "SITIO": [
+      "SIT",
+      "SIT.",
+      "SITIO",
+      "SITIOS"
+    ],
+    "COLONIA": [
+      "COLN",
+      "COLN.",
+      "COLONIA",
+      "COLONIAS"
+    ],
+    "ACESSO": [
+      "ACS",
+      "ACS.",
+      "ACESSO",
+      "ACESSOS"
+    ],
+    "CAMINHO": [
+      "CAM",
+      "CAM.",
+      "CAMINHO",
+      "CAMINHOS"
+    ],
+    "SERVIDAO": [
+      "SRV",
+      "SRV.",
+      "SER",
+      "SER.",
+      "SERVIDAO",
+      "SERVIDOES"
+    ],
+    "VEREDA": [
+      "VRD",
+      "VRD.",
+      "VEREDA",
+      "VEREDAS"
+    ],
+    "CORREGO": [
+      "CRG",
+      "CRG.",
+      "CORREGO",
+      "CORREGOS"
+    ],
+    "VALE": [
+      "VLE",
+      "VALE",
+      "VALES"
+    ],
+    "ENTRADA": [
+      "ENTRADA",
+      "ENTRADAS"
+    ],
+    "ENTRONCAMENTO": [
+      "ENTR",
+      "ENTR.",
+      "ENTRONCAMENTO",
+      "ENTRONCAMENTOS",
+      "ENTROCAMENTO",
+      "ENTROCAMENTOS"
+    ],
+    "DESVIO": [
+      "DESVIO",
+      "DESVIOS"
+    ],
+    "VARIANTE": [
+      "VARIANTE",
+      "VARIANTES"
+    ],
+    "CONTORNO": [
+      "CONTORNO",
+      "CONTORNOS"
+    ],
+    "ANEL": [
+      "ANEL",
+      "ANEIS",
+      "ANEL VIARIO",
+      "RODO ANEL"
+    ],
+    "PROLONGAMENTO": [
+      "PROLONGAMENTO",
+      "PROLONGAMENTOS"
+    ],
+    "POVOADO": [
+      "POV",
+      "POV.",
+      "POVOADO",
+      "POVOADOS"
+    ],
+    "ASSENTAMENTO": [
+      "AST",
+      "ASSENTAMENTO",
+      "ASSENTAMENTOS"
+    ],
+    "COMUNIDADE": [
+      "COMUNIDADE",
+      "COMUNIDADES",
+      "COMUN",
+      "COMUN."
+    ],
+    "ALDEIA": [
+      "ALD",
+      "ALDEIA",
+      "ALDEIAS"
+    ],
+    "QUILOMBO": [
+      "QUILOMBO",
+      "QUILOMBOS"
+    ],
+    "QUADRA": [
+      "QD",
+      "QD.",
+      "QDA",
+      "QDA.",
+      "QUADRA",
+      "QUADRAS"
+    ],
+    "CONJUNTO": [
+      "CJ",
+      "CJ.",
+      "CONJ",
+      "CONJ.",
+      "CONJUNTO",
+      "CONJUNTOS"
+    ],
+    "BLOCO": [
+      "BL",
+      "BL.",
+      "BLC",
+      "BLC.",
+      "BLOCO",
+      "BLOCOS"
+    ],
+    "AREA ESPECIAL": [
+      "AE",
+      "AE.",
+      "AREA ESPECIAL",
+      "AREAS ESPECIAIS"
+    ],
+    "LOTEAMENTO": [
+      "LOT",
+      "LOT.",
+      "LOTM",
+      "LOTEAMENTO",
+      "LOTEAMENTOS"
+    ],
+    "CONDOMINIO": [
+      "COND",
+      "COND.",
+      "CONDOMINIO",
+      "CONDOMINIOS"
+    ],
+    "RESIDENCIAL": [
+      "RESID",
+      "RESID.",
+      "RESIDENCIAL",
+      "RESIDENCIAIS"
+    ],
+    "MODULO": [
+      "MOD",
+      "MOD.",
+      "MODULO",
+      "MODULOS"
+    ],
+    "NUCLEO": [
+      "NUC",
+      "NUC.",
+      "NUCLEO",
+      "NUCLEOS",
+      "NUCLEO RURAL"
+    ],
+    "TRECHO": [
+      "TRC",
+      "TRC.",
+      "TRECHO",
+      "TRECHOS"
+    ],
+    "AREA": [
+      "AR",
+      "AR.",
+      "AREA",
+      "AREAS"
+    ],
+    "SETOR": [
+      "SETOR",
+      "SETORES"
+    ],
+    "VILA": [
+      "VILA",
+      "VILAS"
+    ],
+    "PARQUE": [
+      "PRQ",
+      "PARQUE",
+      "PARQUES"
+    ],
+    "JARDIM": [
+      "JDM",
+      "JARDIM",
+      "JARDINS"
+    ],
+    "BOSQUE": [
+      "BSQ",
+      "BOSQUE",
+      "BOSQUES"
+    ],
+    "RECANTO": [
+      "REC",
+      "REC.",
+      "RECANTO",
+      "RECANTOS"
+    ],
+    "RETIRO": [
+      "RET",
+      "RETIRO",
+      "RETIROS"
+    ],
+    "BALNEARIO": [
+      "BALN",
+      "BALNEARIO",
+      "BALNEARIOS"
+    ],
+    "ESTACAO": [
+      "ESTAC",
+      "ESTN",
+      "ESTACAO",
+      "ESTACOES"
+    ],
+    "TERMINAL": [
+      "TERM",
+      "TERMINAL",
+      "TERMINAIS"
+    ],
+    "RIO": [
+      "RIO",
+      "RIOS"
+    ],
+    "RIBEIRAO": [
+      "RIBEIRAO",
+      "RIBEIROES"
+    ],
+    "RIACHO": [
+      "RIACHO",
+      "RIACHOS"
+    ],
+    "IGARAPE": [
+      "IGARAPE",
+      "IGARAPES"
+    ],
+    "LAGO": [
+      "LAGO",
+      "LAGOS"
+    ],
+    "LAGOA": [
+      "LAGOA",
+      "LAGOAS"
+    ],
+    "ILHA": [
+      "ILHA",
+      "ILHAS"
+    ],
+    "PRAIA": [
+      "PRAIA",
+      "PRAIAS"
+    ],
+    "PORTO": [
+      "PORTO",
+      "PORTOS"
+    ],
+    "PONTE": [
+      "PONTE",
+      "PONTES"
+    ],
+    "CACHOEIRA": [
+      "CACHOEIRA",
+      "CACHOEIRAS"
+    ],
+    "MORRO": [
+      "MRR",
+      "MORRO",
+      "MORROS"
+    ],
+    "SERRA": [
+      "SERRA",
+      "SERRAS"
+    ],
+    "ALTO": [
+      "ALTO",
+      "ALTOS"
+    ],
+    "BAIXA": [
+      "BAIXA",
+      "BAIXAS",
+      "BAIXADA",
+      "BAIXADAS"
+    ],
+    "VARGEM": [
+      "VARGEM",
+      "VARGENS",
+      "VARZEA",
+      "VARZEAS"
+    ],
+    "MARGEM": [
+      "MARG",
+      "MARGEM",
+      "MARGENS",
+      "BEIRA"
+    ],
+    "SUBIDA": [
+      "SUBIDA",
+      "SUBIDAS",
+      "SUB",
+      "SUB."
+    ],
+    "RAMPA": [
+      "RAMPA",
+      "RAMPAS",
+      "RMP",
+      "RMP."
+    ],
+    "PATIO": [
+      "PATIO",
+      "PATIOS",
+      "PTO",
+      "PTO."
+    ],
+    "DISTRITO": [
+      "DISTRITO",
+      "DISTRITOS",
+      "DIST",
+      "DIST."
+    ],
+    "EIXO": [
+      "EIXO",
+      "EIXOS"
+    ],
+    "MARGINAL": [
+      "MARGINAL",
+      "MARGINAIS",
+      "MGN",
+      "MGN."
+    ],
+    "CANAL": [
+      "CANAL",
+      "CANAIS",
+      "CNL",
+      "CNL."
+    ],
+    "PARADA": [
+      "PARADA",
+      "PARADAS",
+      "PRD",
+      "PRD."
+    ],
+    "VALA": [
+      "VALA",
+      "VALAS"
+    ],
+    "CONJUNTO HABITACIONAL": [
+      "CJ HAB",
+      "CJ. HAB.",
+      "CONJ HAB",
+      "CONJ. HAB.",
+      "CONJUNTO HABITACIONAL",
+      "CJ HABITACIONAL"
+    ],
+    "CONJUNTO RESIDENCIAL": [
+      "CJ RES",
+      "CJ. RES.",
+      "CONJ RES",
+      "CONJ. RES.",
+      "CONJUNTO RESIDENCIAL",
+      "CJ RESIDENCIAL"
+    ],
+    "NUCLEO HABITACIONAL": [
+      "NUC HAB",
+      "NUC. HAB.",
+      "NUCLEO HABITACIONAL",
+      "NUC HABITACIONAL"
+    ]
+  },
+  "sigla_df": {
+    "QR": [
+      "QUADRA RESIDENCIAL",
+      "QR",
+      "QD RESIDENCIAL",
+      "Q RESIDENCIAL"
+    ],
+    "QC": [
+      "QUADRA COMERCIAL",
+      "QC",
+      "QD COMERCIAL",
+      "Q COMERCIAL"
+    ],
+    "CL": [
+      "COMERCIO LOCAL",
+      "CL",
+      "QUADRA COMERCIO LOCAL"
+    ],
+    "AC": [
+      "AREA CENTRAL",
+      "AC",
+      "AREA COMERCIAL",
+      "QD AC"
+    ],
+    "SQS": [
+      "SUPERQUADRA SUL",
+      "SQS",
+      "SQ SUL",
+      "SUPER QUADRA SUL"
+    ],
+    "SQN": [
+      "SUPERQUADRA NORTE",
+      "SQN",
+      "SQ NORTE",
+      "SUPER QUADRA NORTE"
+    ],
+    "SQSW": [
+      "SUPERQUADRA SUDOESTE",
+      "SQSW",
+      "SQ SUDOESTE"
+    ],
+    "SQNW": [
+      "SUPERQUADRA NOROESTE",
+      "SQNW",
+      "SQ NOROESTE"
+    ],
+    "EQS": [
+      "ENTREQUADRA SUL",
+      "EQS",
+      "ENTRE QUADRA SUL",
+      "EQ SUL"
+    ],
+    "EQN": [
+      "ENTREQUADRA NORTE",
+      "EQN",
+      "ENTRE QUADRA NORTE",
+      "EQ NORTE"
+    ],
+    "EQSW": [
+      "ENTREQUADRA SUDOESTE",
+      "EQSW"
+    ],
+    "EQNW": [
+      "ENTREQUADRA NOROESTE",
+      "EQNW"
+    ],
+    "CLS": [
+      "COMERCIO LOCAL SUL",
+      "CLS",
+      "CL SUL"
+    ],
+    "CLN": [
+      "COMERCIO LOCAL NORTE",
+      "CLN",
+      "CL NORTE"
+    ],
+    "CLSW": [
+      "COMERCIO LOCAL SUDOESTE",
+      "CLSW"
+    ],
+    "CLNW": [
+      "COMERCIO LOCAL NOROESTE",
+      "CLNW"
+    ],
+    "CCSW": [
+      "CENTRO COMERCIAL SUDOESTE",
+      "CCSW"
+    ],
+    "QMSW": [
+      "QUADRA MISTA SUDOESTE",
+      "QMSW"
+    ],
+    "QRSW": [
+      "QUADRA RESIDENCIAL SUDOESTE",
+      "QRSW"
+    ],
+    "EQ": [
+      "ENTREQUADRA",
+      "EQ"
+    ],
+    "SCS": [
+      "SETOR COMERCIAL SUL",
+      "SCS"
+    ],
+    "SCN": [
+      "SETOR COMERCIAL NORTE",
+      "SCN"
+    ],
+    "SBS": [
+      "SETOR BANCARIO SUL",
+      "SBS"
+    ],
+    "SBN": [
+      "SETOR BANCARIO NORTE",
+      "SBN"
+    ],
+    "SHS": [
+      "SETOR HOTELEIRO SUL",
+      "SHS"
+    ],
+    "SHN": [
+      "SETOR HOTELEIRO NORTE",
+      "SHN"
+    ],
+    "SAUS": [
+      "SETOR DE AUTARQUIAS SUL",
+      "SAUS",
+      "SETOR AUTARQUIAS SUL"
+    ],
+    "SAUN": [
+      "SETOR DE AUTARQUIAS NORTE",
+      "SAUN",
+      "SETOR AUTARQUIAS NORTE"
+    ],
+    "SRTVS": [
+      "SETOR DE RADIO E TELEVISAO SUL",
+      "SRTVS",
+      "SETOR RADIO E TV SUL"
+    ],
+    "SRTVN": [
+      "SETOR DE RADIO E TELEVISAO NORTE",
+      "SRTVN",
+      "SETOR RADIO E TV NORTE"
+    ],
+    "SMHN": [
+      "SETOR MEDICO HOSPITALAR NORTE",
+      "SMHN",
+      "SETOR MEDICO HOSPITALAR DE BRASILIA NORTE"
+    ],
+    "SMHS": [
+      "SETOR MEDICO HOSPITALAR SUL",
+      "SMHS",
+      "SETOR MEDICO HOSPITALAR DE BRASILIA SUL"
+    ],
+    "SGAN": [
+      "SETOR DE GRANDES AREAS NORTE",
+      "SGAN",
+      "SETOR GRANDES AREAS NORTE"
+    ],
+    "SGAS": [
+      "SETOR DE GRANDES AREAS SUL",
+      "SGAS",
+      "SETOR GRANDES AREAS SUL"
+    ],
+    "SEPN": [
+      "SETOR DE EDIFICIOS PUBLICOS NORTE",
+      "SEPN"
+    ],
+    "SEPS": [
+      "SETOR DE EDIFICIOS PUBLICOS SUL",
+      "SEPS"
+    ],
+    "SEN": [
+      "SETOR DE EMBAIXADAS NORTE",
+      "SEN"
+    ],
+    "SES": [
+      "SETOR DE EMBAIXADAS SUL",
+      "SES"
+    ],
+    "SCES": [
+      "SETOR DE CLUBES ESPORTIVOS SUL",
+      "SCES",
+      "SETOR DE CLUBES SUL"
+    ],
+    "SCEN": [
+      "SETOR DE CLUBES ESPORTIVOS NORTE",
+      "SCEN",
+      "SETOR DE CLUBES NORTE"
+    ],
+    "SCLRN": [
+      "SETOR COMERCIAL LOCAL RESIDENCIAL NORTE",
+      "SCLRN",
+      "SCLR NORTE"
+    ],
+    "SCLRS": [
+      "SETOR COMERCIAL LOCAL RESIDENCIAL SUL",
+      "SCLRS",
+      "SCLR SUL"
+    ],
+    "SHCGN": [
+      "SETOR DE HABITACOES COLETIVAS GEMINADAS NORTE",
+      "SHCGN"
+    ],
+    "SHCGS": [
+      "SETOR DE HABITACOES COLETIVAS GEMINADAS SUL",
+      "SHCGS"
+    ],
+    "SHIGS": [
+      "SETOR DE HABITACOES INDIVIDUAIS GEMINADAS SUL",
+      "SHIGS"
+    ],
+    "SHCES": [
+      "SETOR DE HABITACOES COLETIVAS ECONOMICAS SUL",
+      "SHCES"
+    ],
+    "SRES": [
+      "SETOR DE RESIDENCIAS ECONOMICAS SUL",
+      "SRES"
+    ],
+    "SHIS": [
+      "SETOR DE HABITACOES INDIVIDUAIS SUL",
+      "SHIS"
+    ],
+    "SHIN": [
+      "SETOR DE HABITACOES INDIVIDUAIS NORTE",
+      "SHIN"
+    ],
+    "SMLN": [
+      "SETOR DE MANSOES LAGO NORTE",
+      "SMLN"
+    ],
+    "SMDB": [
+      "SETOR DE MANSOES DOM BOSCO",
+      "SMDB"
+    ],
+    "SMPW": [
+      "SETOR DE MANSOES PARK WAY",
+      "SMPW"
+    ],
+    "SIG": [
+      "SETOR DE INDUSTRIAS GRAFICAS",
+      "SIG"
+    ],
+    "SIA": [
+      "SETOR DE INDUSTRIA E ABASTECIMENTO",
+      "SIA"
+    ],
+    "SOF": [
+      "SETOR DE OFICINAS",
+      "SOF"
+    ],
+    "SOFN": [
+      "SETOR DE OFICINAS NORTE",
+      "SOFN"
+    ],
+    "SOFS": [
+      "SETOR DE OFICINAS SUL",
+      "SOFS"
+    ],
+    "SMU": [
+      "SETOR MILITAR URBANO",
+      "SMU"
+    ],
+    "SMAS": [
+      "SETOR DE MULTIPLAS ATIVIDADES SUL",
+      "SMAS"
+    ],
+    "SHTN": [
+      "SETOR DE HOTEIS E TURISMO NORTE",
+      "SHTN"
+    ],
+    "SAF": [
+      "SETOR DE ADMINISTRACAO FEDERAL",
+      "SAF"
+    ],
+    "SAFS": [
+      "SETOR DE ADMINISTRACAO FEDERAL SUL",
+      "SAFS"
+    ],
+    "SAFN": [
+      "SETOR DE ADMINISTRACAO FEDERAL NORTE",
+      "SAFN"
+    ],
+    "SAM": [
+      "SETOR DE ADMINISTRACAO MUNICIPAL",
+      "SAM"
+    ],
+    "STRC": [
+      "SETOR DE TRANSPORTE RODOVIARIO DE CARGAS",
+      "STRC"
+    ],
+    "SCIA": [
+      "SETOR COMPLEMENTAR DE INDUSTRIA E ABASTECIMENTO",
+      "SCIA"
+    ],
+    "SPO": [
+      "SETOR POLICIAL",
+      "SPO",
+      "SETOR POLICIAL SUL"
+    ],
+    "STN": [
+      "SETOR TERMINAL NORTE",
+      "STN"
+    ],
+    "STS": [
+      "SETOR TERMINAL SUL",
+      "STS"
+    ],
+    "SGO": [
+      "SETOR DE GARAGENS E OFICINAS",
+      "SGO"
+    ],
+    "SGON": [
+      "SETOR DE GARAGENS E OFICINAS NORTE",
+      "SGON"
+    ],
+    "SGOS": [
+      "SETOR DE GARAGENS E OFICINAS SUL",
+      "SGOS"
+    ],
+    "QNL": [
+      "QUADRA NORTE L",
+      "QNL"
+    ],
+    "QNM": [
+      "QUADRA NORTE M",
+      "QNM"
+    ],
+    "QNN": [
+      "QUADRA NORTE N",
+      "QNN"
+    ],
+    "QNO": [
+      "QUADRA NORTE O",
+      "QNO"
+    ],
+    "QNQ": [
+      "QUADRA NORTE Q",
+      "QNQ"
+    ],
+    "QNR": [
+      "QUADRA NORTE R",
+      "QNR"
+    ],
+    "QNP": [
+      "QUADRA NORTE P",
+      "QNP"
+    ],
+    "EQNL": [
+      "ENTREQUADRA NORTE L",
+      "EQNL"
+    ],
+    "EQNM": [
+      "ENTREQUADRA NORTE M",
+      "EQNM"
+    ],
+    "EQNN": [
+      "ENTREQUADRA NORTE N",
+      "EQNN"
+    ],
+    "EQNO": [
+      "ENTREQUADRA NORTE O",
+      "EQNO"
+    ],
+    "EQNQ": [
+      "ENTREQUADRA NORTE Q",
+      "EQNQ"
+    ],
+    "EQNR": [
+      "ENTREQUADRA NORTE R",
+      "EQNR"
+    ],
+    "EQNP": [
+      "ENTREQUADRA NORTE P",
+      "EQNP"
+    ],
+    "QNA": [
+      "QUADRA NORTE A",
+      "QNA"
+    ],
+    "QNB": [
+      "QUADRA NORTE B",
+      "QNB"
+    ],
+    "QNC": [
+      "QUADRA NORTE C",
+      "QNC"
+    ],
+    "QND": [
+      "QUADRA NORTE D",
+      "QND"
+    ],
+    "QNE": [
+      "QUADRA NORTE E",
+      "QNE"
+    ],
+    "QNF": [
+      "QUADRA NORTE F",
+      "QNF"
+    ],
+    "QNG": [
+      "QUADRA NORTE G",
+      "QNG"
+    ],
+    "QNH": [
+      "QUADRA NORTE H",
+      "QNH"
+    ],
+    "QNJ": [
+      "QUADRA NORTE J",
+      "QNJ"
+    ],
+    "QSA": [
+      "QUADRA SUL A",
+      "QSA"
+    ],
+    "QSB": [
+      "QUADRA SUL B",
+      "QSB"
+    ],
+    "QSC": [
+      "QUADRA SUL C",
+      "QSC"
+    ],
+    "QSD": [
+      "QUADRA SUL D",
+      "QSD"
+    ],
+    "QSE": [
+      "QUADRA SUL E",
+      "QSE"
+    ],
+    "QSF": [
+      "QUADRA SUL F",
+      "QSF"
+    ],
+    "QSG": [
+      "QUADRA SUL G",
+      "QSG"
+    ],
+    "QSH": [
+      "QUADRA SUL H",
+      "QSH"
+    ],
+    "CNB": [
+      "COMERCIO NORTE B",
+      "CNB"
+    ],
+    "CND": [
+      "COMERCIO NORTE D",
+      "CND"
+    ],
+    "CNE": [
+      "COMERCIO NORTE E",
+      "CNE"
+    ],
+    "CNF": [
+      "COMERCIO NORTE F",
+      "CNF"
+    ],
+    "CNG": [
+      "COMERCIO NORTE G",
+      "CNG"
+    ],
+    "CSB": [
+      "COMERCIO SUL B",
+      "CSB"
+    ],
+    "CSD": [
+      "COMERCIO SUL D",
+      "CSD"
+    ],
+    "CSE": [
+      "COMERCIO SUL E",
+      "CSE"
+    ],
+    "CSF": [
+      "COMERCIO SUL F",
+      "CSF"
+    ],
+    "CSG": [
+      "COMERCIO SUL G",
+      "CSG"
+    ],
+    "QS": [
+      "QUADRA SUL",
+      "QS"
+    ],
+    "QN": [
+      "QUADRA NORTE",
+      "QN"
+    ],
+    "QI": [
+      "QUADRA INTERNA",
+      "QI"
+    ],
+    "QE": [
+      "QUADRA ESPECIAL",
+      "QE"
+    ],
+    "QELC": [
+      "QUADRA ESPECIAL DE LAZER E COMERCIO",
+      "QELC"
+    ],
+    "SHSN": [
+      "SETOR HABITACIONAL SOL NASCENTE",
+      "SHSN"
+    ],
+    "SHVP": [
+      "SETOR HABITACIONAL VICENTE PIRES",
+      "SHVP"
+    ],
+    "SHA": [
+      "SETOR HABITACIONAL ARNIQUEIRA",
+      "SHA"
+    ],
+    "SLE": [
+      "SETOR LESTE",
+      "SLE"
+    ],
+    "SOE": [
+      "SETOR OESTE",
+      "SOE"
+    ],
+    "SSU": [
+      "SETOR SUL",
+      "SSU"
+    ],
+    "SNO": [
+      "SETOR NORTE",
+      "SNO"
+    ],
+    "SRIA": [
+      "SETOR RESIDENCIAL INDUSTRIA E ABASTECIMENTO",
+      "SRIA"
+    ],
+    "ACAMPAMENTO": [
+      "ACAMPAMENTO",
+      "ACAMP",
+      "ACAMP."
+    ],
+    "SETOR RESIDENCIAL LESTE": [
+      "SETOR RESIDENCIAL LESTE",
+      "SRL"
+    ],
+    "SETOR RESIDENCIAL OESTE": [
+      "SETOR RESIDENCIAL OESTE",
+      "SRO"
+    ],
+    "POLO DE MODAS": [
+      "POLO DE MODAS",
+      "POLO MODAS",
+      "POLO DA MODA"
+    ],
+    "ADE": [
+      "AREA DE DESENVOLVIMENTO ECONOMICO",
+      "ADE"
+    ],
+    "EPTG": [
+      "ESTRADA PARQUE TAGUATINGA",
+      "EPTG"
+    ],
+    "EPNB": [
+      "ESTRADA PARQUE NUCLEO BANDEIRANTE",
+      "EPNB"
+    ],
+    "EPCT": [
+      "ESTRADA PARQUE CONTORNO",
+      "EPCT"
+    ],
+    "EPIA": [
+      "ESTRADA PARQUE INDUSTRIA E ABASTECIMENTO",
+      "EPIA"
+    ],
+    "EPCL": [
+      "ESTRADA PARQUE CEILANDIA",
+      "EPCL",
+      "ESTRUTURAL"
+    ],
+    "EPPR": [
+      "ESTRADA PARQUE PARANOA",
+      "EPPR"
+    ],
+    "EPDB": [
+      "ESTRADA PARQUE DOM BOSCO",
+      "EPDB"
+    ]
+  },
+  "siglas_regionais": {
+    "ARNO": [
+      "AREA RESIDENCIAL NOROESTE",
+      "ARNO"
+    ],
+    "ARNE": [
+      "AREA RESIDENCIAL NORDESTE",
+      "ARNE"
+    ],
+    "ARSO": [
+      "AREA RESIDENCIAL SUDOESTE",
+      "ARSO"
+    ],
+    "ARSE": [
+      "AREA RESIDENCIAL SUDESTE",
+      "ARSE"
+    ],
+    "ACNO": [
+      "AREA COMERCIAL NOROESTE",
+      "ACNO"
+    ],
+    "ACNE": [
+      "AREA COMERCIAL NORDESTE",
+      "ACNE"
+    ],
+    "ACSO": [
+      "AREA COMERCIAL SUDOESTE",
+      "ACSO"
+    ],
+    "ACSE": [
+      "AREA COMERCIAL SUDESTE",
+      "ACSE"
+    ],
+    "ACSU": [
+      "AREA COMERCIAL SUL",
+      "ACSU"
+    ],
+    "ACSN": [
+      "AREA COMERCIAL NORTE",
+      "ACSN"
+    ],
+    "ALCNO": [
+      "AREA DE LOTEAMENTO COMERCIAL NOROESTE",
+      "ALCNO"
+    ],
+    "ALCSO": [
+      "AREA DE LOTEAMENTO COMERCIAL SUDOESTE",
+      "ALCSO"
+    ],
+    "ASRU": [
+      "AREA SETORIAL RURAL URBANA",
+      "ASRU"
+    ],
+    "ASRN": [
+      "AREA SETORIAL RURAL NORTE",
+      "ASRN"
+    ],
+    "AICSU": [
+      "AREA INDUSTRIAL E COMERCIAL SUL",
+      "AICSU"
+    ],
+    "AICSO": [
+      "AREA INDUSTRIAL E COMERCIAL SUDOESTE",
+      "AICSO"
+    ],
+    "LO": [
+      "LESTE OESTE",
+      "LO",
+      "AVENIDA LO",
+      "AV LO"
+    ],
+    "NS": [
+      "NORTE SUL",
+      "NS",
+      "AVENIDA NS",
+      "AV NS"
+    ],
+    "TLO": [
+      "TAQUARI LESTE OESTE",
+      "TLO"
+    ],
+    "TNS": [
+      "TAQUARI NORTE SUL",
+      "TNS"
+    ],
+    "FOLHA": [
+      "FOLHA",
+      "FL",
+      "FL.",
+      "FOLHAS"
+    ],
+    "ZONA": [
+      "ZONA",
+      "ZN",
+      "ZN."
+    ],
+    "COHAB": [
+      "COHAB",
+      "CIA HABITACIONAL",
+      "COMPANHIA HABITACIONAL",
+      "COMPANHIA DE HABITACAO POPULAR"
+    ],
+    "URBIS": [
+      "URBIS",
+      "HABITACAO URBIS"
+    ],
+    "CDHU": [
+      "CDHU",
+      "CIA DE DESENVOLVIMENTO HABITACIONAL E URBANO"
+    ],
+    "PROMORAR": [
+      "PROMORAR",
+      "PRO-MORAR"
+    ]
+  },
+  "titulo": {
+    "DOUTOR": [
+      "DR",
+      "DR.",
+      "DTO",
+      "DTR",
+      "DOUT",
+      "DOUTOR"
+    ],
+    "DOUTORA": [
+      "DRA",
+      "DRA.",
+      "DOUTORA"
+    ],
+    "PROFESSOR": [
+      "PROF",
+      "PROF.",
+      "PROFR",
+      "PROFESSOR"
+    ],
+    "PROFESSORA": [
+      "PROFA",
+      "PROFA.",
+      "PROFESSORA"
+    ],
+    "CORONEL": [
+      "CEL",
+      "CEL.",
+      "CRN",
+      "CORONEL"
+    ],
+    "PRESIDENTE": [
+      "PRES",
+      "PRES.",
+      "PTE",
+      "PRTE",
+      "PRESIDENTE"
+    ],
+    "GOVERNADOR": [
+      "GOV",
+      "GOV.",
+      "GOVERNADOR"
+    ],
+    "GOVERNADORA": [
+      "GOVA",
+      "GOVA.",
+      "GOVERNADORA"
+    ],
+    "ENGENHEIRO": [
+      "ENG",
+      "ENG.",
+      "ENGO",
+      "ENGENHEIRO"
+    ],
+    "ENGENHEIRA": [
+      "ENGA",
+      "ENGA.",
+      "ENGENHEIRA"
+    ],
+    "SANTO": [
+      "STO",
+      "STO.",
+      "SANTO"
+    ],
+    "SANTA": [
+      "STA",
+      "STA.",
+      "SANTA"
+    ],
+    "DEPUTADO": [
+      "DEP",
+      "DEP.",
+      "DEPUTADO"
+    ],
+    "DEPUTADA": [
+      "DEPA",
+      "DEPA.",
+      "DEPUTADA"
+    ],
+    "VEREADOR": [
+      "VER",
+      "VER.",
+      "VR",
+      "VEREADOR"
+    ],
+    "VEREADORA": [
+      "VERA",
+      "VERA.",
+      "VEREADORA"
+    ],
+    "GENERAL": [
+      "GEN",
+      "GEN.",
+      "GENERAL"
+    ],
+    "TENENTE": [
+      "TEN",
+      "TEN.",
+      "TTE",
+      "TENENTE"
+    ],
+    "SARGENTO": [
+      "SGT",
+      "SGT.",
+      "SARGENTO"
+    ],
+    "BRIGADEIRO": [
+      "BRIG",
+      "BRIG.",
+      "BRIGADEIRO"
+    ],
+    "ALMIRANTE": [
+      "ALMTE",
+      "ALMTE.",
+      "ALMIRANTE"
+    ],
+    "MAJOR": [
+      "MAJ",
+      "MAJ.",
+      "MAJOR"
+    ],
+    "COMANDANTE": [
+      "CMTE",
+      "CMTE.",
+      "COMANDANTE"
+    ],
+    "DESEMBARGADOR": [
+      "DES",
+      "DES.",
+      "DESEMBARGADOR"
+    ],
+    "DESEMBARGADORA": [
+      "DESA",
+      "DESA.",
+      "DESEMBARGADORA"
+    ],
+    "MONSENHOR": [
+      "MONS",
+      "MONS.",
+      "MONSENHOR"
+    ],
+    "BISPO": [
+      "BSP",
+      "BISPO"
+    ],
+    "ARCEBISPO": [
+      "ARCB",
+      "ARCEBISPO"
+    ],
+    "CARDEAL": [
+      "CARD",
+      "CARDEAL"
+    ],
+    "REVERENDO": [
+      "REV",
+      "REV.",
+      "REVERENDO"
+    ],
+    "REVERENDISSIMO": [
+      "REVMO",
+      "REVMO.",
+      "REVERENDISSIMO"
+    ],
+    "SAO": [
+      "SAO"
+    ],
+    "PADRE": [
+      "PADRE",
+      "PAD",
+      "PAD.",
+      "PDR",
+      "PDR."
+    ],
+    "NOSSA SENHORA": [
+      "NOSSA SENHORA",
+      "N. SRA.",
+      "N SRA",
+      "NSA",
+      "NSA.",
+      "N. SRA"
+    ],
+    "DOM": [
+      "DOM"
+    ],
+    "DONA": [
+      "DONA",
+      "DNA",
+      "DNA."
+    ],
+    "FREI": [
+      "FREI",
+      "FR."
+    ],
+    "PASTOR": [
+      "PASTOR",
+      "PST",
+      "PST.",
+      "PAS",
+      "PAS.",
+      "PAST",
+      "PAST."
+    ],
+    "PASTORA": [
+      "PASTORA",
+      "PSTA",
+      "PSTA."
+    ],
+    "PAPA": [
+      "PAPA"
+    ],
+    "MADRE": [
+      "MADRE",
+      "MDR",
+      "MDR."
+    ],
+    "CONEGO": [
+      "CONEGO",
+      "CONG",
+      "CONG."
+    ],
+    "IRMA": [
+      "IRMA",
+      "IR."
+    ],
+    "IRMAO": [
+      "IRMAO"
+    ],
+    "IRMAOS": [
+      "IRMAOS"
+    ],
+    "BARAO": [
+      "BARAO",
+      "BAR",
+      "BAR."
+    ],
+    "BARONESA": [
+      "BARONESA",
+      "BNSA",
+      "BNSA."
+    ],
+    "VISCONDE": [
+      "VISCONDE",
+      "VISC",
+      "VISC."
+    ],
+    "VISCONDESSA": [
+      "VISCONDESSA"
+    ],
+    "CONDE": [
+      "CONDE",
+      "CND",
+      "CND."
+    ],
+    "CONDESSA": [
+      "CONDESSA"
+    ],
+    "DUQUE": [
+      "DUQUE",
+      "DUQ",
+      "DUQ.",
+      "DQ."
+    ],
+    "DUQUESA": [
+      "DUQUESA"
+    ],
+    "MARQUES": [
+      "MARQUES",
+      "MARQ",
+      "MARQ."
+    ],
+    "MARQUESA": [
+      "MARQUESA"
+    ],
+    "PRINCIPE": [
+      "PRINCIPE",
+      "PRNC",
+      "PRNC."
+    ],
+    "PRINCESA": [
+      "PRINCESA",
+      "PRCS",
+      "PRCS."
+    ],
+    "INFANTE": [
+      "INFANTE"
+    ],
+    "PREFEITO": [
+      "PREFEITO",
+      "PREF",
+      "PREF.",
+      "PFT",
+      "PFT."
+    ],
+    "PREFEITA": [
+      "PREFEITA",
+      "PREFA",
+      "PREFA."
+    ],
+    "SENADOR": [
+      "SENADOR",
+      "SENAD",
+      "SENAD."
+    ],
+    "SENADORA": [
+      "SENADORA"
+    ],
+    "MINISTRO": [
+      "MINISTRO",
+      "MIN.",
+      "MINIST",
+      "MINIST."
+    ],
+    "MINISTRA": [
+      "MINISTRA"
+    ],
+    "JUIZ": [
+      "JUIZ",
+      "JZ",
+      "JZ."
+    ],
+    "JUIZA": [
+      "JUIZA",
+      "JZA",
+      "JZA."
+    ],
+    "DELEGADO": [
+      "DELEGADO",
+      "DELEG",
+      "DELEG.",
+      "DLG",
+      "DLG."
+    ],
+    "DELEGADA": [
+      "DELEGADA",
+      "DELA.",
+      "DELEGA",
+      "DELEGA."
+    ],
+    "DELEGADOS": [
+      "DELEGADOS"
+    ],
+    "COMENDADOR": [
+      "COMENDADOR",
+      "COMEND",
+      "COMEND."
+    ],
+    "COMENDADORA": [
+      "COMENDADORA"
+    ],
+    "MAESTRO": [
+      "MAESTRO",
+      "MAEST",
+      "MAEST."
+    ],
+    "MAESTRA": [
+      "MAESTRA"
+    ],
+    "CONSELHEIRO": [
+      "CONSELHEIRO",
+      "CONSELH",
+      "CONSELH."
+    ],
+    "CONSELHEIRA": [
+      "CONSELHEIRA"
+    ],
+    "POETA": [
+      "POETA"
+    ],
+    "POETISA": [
+      "POETISA"
+    ],
+    "MESTRE": [
+      "MESTRE",
+      "MEST",
+      "MEST."
+    ],
+    "MESTRA": [
+      "MESTRA"
+    ],
+    "ARQUITETO": [
+      "ARQUITETO",
+      "ARQ",
+      "ARQ."
+    ],
+    "ARQUITETA": [
+      "ARQUITETA",
+      "ARQA",
+      "ARQA."
+    ],
+    "JORNALISTA": [
+      "JORNALISTA",
+      "JORN",
+      "JORN."
+    ],
+    "JORNALISTAS": [
+      "JORNALISTAS"
+    ],
+    "PIONEIRO": [
+      "PIONEIRO",
+      "PION",
+      "PION."
+    ],
+    "PIONEIRA": [
+      "PIONEIRA"
+    ],
+    "EXPEDICIONARIO": [
+      "EXPEDICIONARIO",
+      "EXPED",
+      "EXPED."
+    ],
+    "EXPEDICIONARIOS": [
+      "EXPEDICIONARIOS"
+    ],
+    "AGRICULTOR": [
+      "AGRICULTOR",
+      "AGRIC",
+      "AGRIC."
+    ],
+    "AGRICULTORES": [
+      "AGRICULTORES"
+    ],
+    "MARECHAL": [
+      "MARECHAL",
+      "MAREC",
+      "MAREC."
+    ],
+    "CAPITAO": [
+      "CAPITAO",
+      "CAP.",
+      "CAP",
+      "CPT",
+      "CPT."
+    ],
+    "SOLDADO": [
+      "SOLDADO",
+      "SOLD",
+      "SOLD."
+    ],
+    "SOLDADOS": [
+      "SOLDADOS"
+    ],
+    "CABO": [
+      "CABO"
+    ],
+    "CABOS": [
+      "CABOS"
+    ],
+    "SUBTENENTE": [
+      "SUBTENENTE",
+      "SUBTEN",
+      "SUBTEN."
+    ],
+    "SUBTENENTES": [
+      "SUBTENENTES"
+    ]
+  },
+  "posicao": {
+    "NORTE": [
+      "N",
+      "NORTE"
+    ],
+    "SUL": [
+      "S",
+      "SUL"
+    ],
+    "LESTE": [
+      "L",
+      "LESTE"
+    ],
+    "OESTE": [
+      "O",
+      "W",
+      "OESTE"
+    ],
+    "SUPERIOR": [
+      "SUP",
+      "SUPERIOR"
+    ],
+    "INFERIOR": [
+      "INF",
+      "INFERIOR"
+    ],
+    "EDIFICIO": [
+      "EDF",
+      "EDIFICIO"
+    ],
+    "APARTAMENTO": [
+      "APTO",
+      "AP",
+      "APARTAMENTO"
+    ],
+    "ANDAR": [
+      "AND",
+      "ANDAR"
+    ]
+  },
+  "termos_ambiguos_bloqueados": {
+    "ST": {
+      "potenciais": [
+        "SANTO",
+        "SANTA",
+        "SETOR"
+      ],
+      "motivo_tecnico": "Colisao severa entre o titulo hagioantropomimico religioso ('ST' = SANTO/SANTA em Minas Gerais, Goias e interior do Brasil) e o tipo de logradouro/zoneamento urbano ('ST' = SETOR no Distrito Federal, Tocantins e Goias). Uma substituicao cega global transformaria 'ST COMERCIAL' em 'SANTO COMERCIAL' ou 'ST ANTONIO' em 'SETOR ANTONIO', gerando falsos positivos e corrompendo a toponimia.",
+      "bloqueio_global": true
+    },
+    "P": {
+      "potenciais": [
+        "PADRE",
+        "PRACA",
+        "PARQUE",
+        "PROFESSOR"
+      ],
+      "motivo_tecnico": "Mais de 98% das ocorrencias de token uniletal 'P' isolado no CNEFE e Correios correspondem a letras de parcelamento de quadra, lote, bloco ou linhagens rurais (ex.: 'LINHA P 50' em Rondonia, 'RUA P' em loteamentos urbanos). Uma expansao incondicional para 'PADRE' ou 'PRACA' descaracterizaria completamente os enderecos alfanumericos.",
+      "bloqueio_global": true
+    },
+    "EST": {
+      "potenciais": [
+        "ESTRADA",
+        "ESTACAO",
+        "ESTADUAL",
+        "ESTANCIA",
+        "ESTADIO"
+      ],
+      "motivo_tecnico": "A sigla 'EST' pode denotar via de transporte ('ESTRADA'), ponto modal ferroviario/metroviario ('ESTACAO'), categorizacao de dominio viario ('ESTADUAL', ex.: Rodovia Estadual) ou empreendimento turistico/residencial ('ESTANCIA'). A expansao automatica para 'ESTRADA' geraria colisoes absurdas como converter 'ESTACAO DA LUZ' em 'ESTRADA DA LUZ'. Apenas 'ESTR' e aceito como abreviatura exclusiva de ESTRADA.",
+      "bloqueio_global": true
+    },
+    "PQ": {
+      "potenciais": [
+        "PARQUE",
+        "PEQUENO",
+        "PEQUENA"
+      ],
+      "motivo_tecnico": "Embora muito utilizado informalmente para 'PARQUE', o termo 'PQ' atua extensivamente na toponimia geografica brasileira e rural como abreviacao do adjetivo dimensional 'PEQUENO' / 'PEQUENA' (ex.: 'CORREGO DO BREJO PQ', 'POVOADO PQ'), alem de figurar como codigo alfanumerico de rua (ex.: 'RUA PQ'). Substituicoes globais eliminam a diferenciacao hidrografica e geomorfologica.",
+      "bloqueio_global": true
+    },
+    "PE": {
+      "potenciais": [
+        "PADRE",
+        "PERNAMBUCO",
+        "PE"
+      ],
+      "motivo_tecnico": "Mais de 90% das ocorrencias de 'PE' no CNEFE representam o substantivo orografico/topografico comum 'PE' (ex.: 'PE DA SERRA', 'PE DO MORRO', 'PE DO MONTE') ou a indicacao de rodovia estadual pernambucana ('PE 090'). Uma expansao cega para o titulo eclesiastico 'PADRE' criaria aberracoes toponimicas como 'RUA PADRE DA SERRA'.",
+      "bloqueio_global": true
+    },
+    "MAR": {
+      "potenciais": [
+        "MARECHAL",
+        "MAR"
+      ],
+      "motivo_tecnico": "Mais de 95% das ocorrencias de 'MAR' no CNEFE e Correios correspondem ao substantivo hidrográfico 'MAR' em bairros litoraneos ou conjuntos com toponimos nauticos (ex.: 'AV MAR VERMELHO', 'RUA MAR AZUL', 'RUA MAR DE ESPANHA', 'RUA MAR DO CARIBE'). A substituicao global por 'MARECHAL' descaracterizaria todo o lexico postal oceanografico.",
+      "bloqueio_global": true
+    },
+    "SEN": {
+      "potenciais": [
+        "SENADOR",
+        "SEM"
+      ],
+      "motivo_tecnico": "No CNEFE e bases cadastrais historicas, 'SEN' e quase que exclusivamente um erro de digitacao ou abreviatura corrupta de recenseador para 'SEM' (ex.: 'SEN DENOMINACAO' = SEM DENOMINACAO, 'SEN NOME' = SEM NOME). Expandi-lo cegamente para 'SENADOR' transformaria milhares de logradouros sem nome em vias atribuidas a parlamentares.",
+      "bloqueio_global": true
+    },
+    "D": {
+      "potenciais": [
+        "DOM",
+        "DONA"
+      ],
+      "motivo_tecnico": "Mais de 99% dos casos do caractere isolado 'D' representam o indexador de loteamento ou quadra ('RUA D', 'QUADRA D', 'BLOCO D'). O uso para o titulo 'DOM' e ultrarrestrito (ex.: 'DOM PEDRO') e nao pode ser aplicado genericamente sem causar falsos positivos em larga escala.",
+      "bloqueio_global": true
+    },
+    "MAL": {
+      "potenciais": [
+        "MARECHAL",
+        "MAL"
+      ],
+      "motivo_tecnico": "Ocorre em toponimos botânicos e folcloricos consagrados como 'MAL ME QUER', 'MAL ASSOMBRADO', 'MAL ACABADO' ou hidronimos como 'CORREGO DO MAL'. A expansao indiscriminada para a patente 'MARECHAL' desvirtua logradouros historicos e florais.",
+      "bloqueio_global": true
+    },
+    "COL": {
+      "potenciais": [
+        "COLONIA",
+        "COLEGIO",
+        "COLINA",
+        "CORONEL"
+      ],
+      "motivo_tecnico": "Colisao de alta entropia entre divisao territorial agricola ('COLONIA AGRICOLA'), predio institucional de ensino ('COLEGIO ESTADUAL'), acidente geografico de relevo ('COLINA VERDE') e posto militar ('CORONEL').",
+      "bloqueio_global": true
+    },
+    "VL": {
+      "potenciais": [
+        "VILA",
+        "VIELA",
+        "VALE"
+      ],
+      "motivo_tecnico": "No planejamento urbano e no sistema viario, 'VILA' e 'VIELA' possuem naturezas e capacidades de trafego diametralmente opostas (bairro/loteamento vs passagem estrita de pedestres). A equivalencia indiscriminada causa distorcao funcional no georreferenciamento.",
+      "bloqueio_global": true
+    },
+    "RES": {
+      "potenciais": [
+        "RESIDENCIAL",
+        "RESERVA"
+      ],
+      "motivo_tecnico": "Conflito direto entre empreendimento imobiliario habitacional privado ('RESIDENCIAL') e unidade de protecao integral ou ambiental ('RESERVA BIOLOGICA', 'RESERVA ECOLOGICA').",
+      "bloqueio_global": true
+    },
+    "JD": {
+      "potenciais": [
+        "JARDIM",
+        "JARDINETE"
+      ],
+      "motivo_tecnico": "Em capitais como Curitiba, 'JARDINETE' e uma classe legal especifica de logradouro (praca/pocket park de pedestres), nao devendo ser amalgamado compulsoriamente a loteamentos ou bairros 'JARDIM'.",
+      "bloqueio_global": true
+    },
+    "CH": {
+      "potenciais": [
+        "CHACARA",
+        "CHAPA",
+        "CHOUPANA"
+      ],
+      "motivo_tecnico": "Token uniletal ou biletal que se confunde com indices alfanumericos de glebas e quadras ('QUADRA CH') e tipos primitivos de habitacao. Apenas 'CHAC' e homologado como abreviatura segura de CHACARA.",
+      "bloqueio_global": true
+    },
+    "MOD": {
+      "potenciais": [
+        "MODULO",
+        "MODELO"
+      ],
+      "motivo_tecnico": "Colisao entre unidade cadastral urbana ('MODULO', comum no DF) e atributo toponimico de propriedades rurais e vilas ('FAZENDA MODELO', 'VILA MODELO').",
+      "bloqueio_global": true
+    },
+    "TR": {
+      "potenciais": [
+        "TRAVESSA",
+        "TRECHO",
+        "TRINCHEIRA"
+      ],
+      "motivo_tecnico": "Embora consagrado como 'TRAVESSA' em areas urbanas tradicionais, no Distrito Federal e em faixas de dominio rodoviario o prefixo 'TR' frequentemente designa 'TRECHO' rodoviario ou 'TRINCHEIRA'. Deve ser aplicado com filtro contextual de tipologia.",
+      "bloqueio_global": false
+    },
+    "DEL": {
+      "potenciais": [
+        "DELEGADO"
+      ],
+      "motivo_tecnico": "Colisão severa com partícula patronímica ou toponímica de origem hispânica/italiana ('JOAO DEL REI', 'MAR DEL PLATA', 'MENOTTI DEL PICCHIA', 'VINA DEL MAR', 'CARLOS DEL PRETE'). Uma expansão cega global transformaria 'Rua João Del Rei' em 'Rua João Delegado Rei'. Apenas 'DELEG' e 'DLG' são aceitos incondicionalmente.",
+      "bloqueio_global": true
+    },
+    "COM": {
+      "potenciais": [
+        "COMENDADOR",
+        "COMUNIDADE"
+      ],
+      "motivo_tecnico": "Colisão maciça com a preposição gramatical portuguesa 'com' ('DIVISA COM BANHADAO', 'ALIANCA COM DEUS', 'CRUZAMENTO COM A RUA X'). Uma expansão incondicional corromperia milhares de logradouros compostos. Apenas 'COMEND' e 'COMUN' são aceitos incondicionalmente.",
+      "bloqueio_global": true
+    },
+    "SD": {
+      "potenciais": [
+        "SOLDADO"
+      ],
+      "motivo_tecnico": "Colisão em loteamentos com identificador alfanumérico ou acrônimo de residencial ('Rua SD 1' no Residencial Sonho Dourado ou Santos Dumont em Goiás/Pará). Uma substituição cega transformaria a quadra/rua em 'Rua Soldado 1'.",
+      "bloqueio_global": true
+    },
+    "CB": {
+      "potenciais": [
+        "CABO"
+      ],
+      "motivo_tecnico": "Colisão com identificadores alfanuméricos de lote/bairro ('Quadra CB', 'Rua CB 1' no Residencial Cléa Borges).",
+      "bloqueio_global": true
+    },
+    "PR": {
+      "potenciais": [
+        "PASTOR",
+        "PRACA"
+      ],
+      "motivo_tecnico": "Colisão severa com a sigla oficial da Unidade Federativa do Estado do Paraná ('PR') e com rodovias estaduais paranaenses ('Rodovia PR 281', 'PR 510', 'PR 090'). Uma expansão cega para PASTOR transformaria rodovias em 'Rodovia Pastor 281'.",
+      "bloqueio_global": true
+    },
+    "VERA": {
+      "potenciais": [
+        "VEREADORA",
+        "VERA"
+      ],
+      "motivo_tecnico": "Colisao severa com o prenome feminino proprio consagrado VERA (ex.: VERA CRUZ, VERA LUCIA). Uma expansao cega de VERA para VEREADORA corromperia logradouros historicos.",
+      "bloqueio_global": true
+    },
+    "DELA": {
+      "potenciais": [
+        "DELEGADA",
+        "DELA"
+      ],
+      "motivo_tecnico": "Colisao patronimica.",
+      "bloqueio_global": true
+    },
+    "CABO": {
+      "potenciais": [
+        "CABO_MILITAR",
+        "CABO_GEOGRAFICO"
+      ],
+      "motivo_tecnico": "Colisao com acidente geografico (CABO FRIO, CABO VERDE).",
+      "bloqueio_global": true
+    }
+  },
+  "termos_condicionais_1_para_1": {
+    "ST": {
+      "potenciais": [
+        "SETOR",
+        "SANTO"
+      ],
+      "regra_contextual": "Permitido apenas quando ha correspondencia unica (1:1) de radical no mesmo bairro ou municipio.",
+      "preferencia_uf": {
+        "DF": "SETOR",
+        "GO": "SETOR",
+        "TO": "SETOR",
+        "PADRAO": "SANTO"
+      }
+    },
+    "EST": {
+      "potenciais": [
+        "ESTRADA",
+        "ESTACAO"
+      ],
+      "regra_contextual": "Permitido apenas quando ha correspondencia unica (1:1) de radical no mesmo bairro ou municipio.",
+      "preferencia_tipo": "ESTRADA"
+    },
+    "MOD": {
+      "potenciais": [
+        "MODULO",
+        "MODELO"
+      ],
+      "regra_contextual": "Permitido apenas quando ha correspondencia unica (1:1) de radical no mesmo bairro ou municipio.",
+      "preferencia_uf": {
+        "DF": "MODULO",
+        "PADRAO": "MODULO"
+      }
+    },
+    "COL": {
+      "potenciais": [
+        "COLONIA",
+        "COLEGIO"
+      ],
+      "regra_contextual": "Permitido apenas quando ha correspondencia unica (1:1) de radical no mesmo bairro ou municipio."
+    },
+    "VL": {
+      "potenciais": [
+        "VILA",
+        "VIELA"
+      ],
+      "regra_contextual": "Permitido apenas quando ha correspondencia unica (1:1) de radical no mesmo bairro ou municipio."
+    },
+    "PE": {
+      "potenciais": [
+        "PADRE"
+      ],
+      "regra_contextual": "Permitido apenas quando o radical e antropomorfico e unico no bairro (1:1), e estritamente proibido se preceder termos de relevo (SERRA, MORRO, MONTE)."
+    },
+    "PR": {
+      "potenciais": [
+        "PASTOR"
+      ],
+      "regra_contextual": "Permitido apenas quando o radical é antropomórfico ou religioso e único no bairro (1:1), e estritamente proibido se preceder identificador numérico de rodovia estadual ou se a UF for PR em contexto rodoviário."
+    },
+    "SD": {
+      "potenciais": [
+        "SOLDADO"
+      ],
+      "regra_contextual": "Permitido apenas quando o radical subsequente for antropônimo e houver correspondência única (1:1) no bairro/município, proibido se seguido exclusivamente de numeral puro."
+    },
+    "CB": {
+      "potenciais": [
+        "CABO"
+      ],
+      "regra_contextual": "Permitido apenas quando o radical subsequente for antropônimo e houver correspondência única (1:1) no bairro/município, proibido se seguido exclusivamente de numeral puro."
+    },
+    "DEL": {
+      "potenciais": [
+        "DELEGADO"
+      ],
+      "regra_contextual": "Permitido apenas quando o radical subsequente for antropônimo conhecido e houver correspondência única (1:1) no bairro/município, estritamente proibido se preceder REI, REY, MAR, PLATA, PICCHIA."
+    }
+  }
+}

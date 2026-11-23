@@ -1,0 +1,80 @@
+{
+  "description": "Dicionário Restritivo e Auditado de Equivalências de Títulos e Abreviaturas Toponímicas (SGeoBR). Baseado no cruzamento empírico nacional de 4,26M de vias do CNEFE com 1,13M dos Correios.",
+  "safe_expansions": {
+    "DR": "DOUTOR",
+    "DRA": "DOUTORA",
+    "DTO": "DOUTOR",
+    "DTR": "DOUTOR",
+    "DOUT": "DOUTOR",
+    "PROF": "PROFESSOR",
+    "PROFA": "PROFESSORA",
+    "PROFR": "PROFESSOR",
+    "CEL": "CORONEL",
+    "CRN": "CORONEL",
+    "PRES": "PRESIDENTE",
+    "PTE": "PRESIDENTE",
+    "PRTE": "PRESIDENTE",
+    "GOV": "GOVERNADOR",
+    "ENG": "ENGENHEIRO",
+    "ENGO": "ENGENHEIRO",
+    "STA": "SANTA",
+    "STO": "SANTO",
+    "DEP": "DEPUTADO",
+    "VER": "VEREADOR",
+    "VR": "VEREADOR",
+    "GEN": "GENERAL",
+    "TEN": "TENENTE",
+    "TTE": "TENENTE",
+    "SGT": "SARGENTO",
+    "BRIG": "BRIGADEIRO"
+  },
+  "ambiguous_or_contextual": {
+    "PE": {
+      "potential": "PADRE",
+      "risk": "Mais de 90% das ocorrências no CNEFE são 'Pé' geográfico (PÉ DA SERRA, PÉ DO MORRO) ou Rodovias Estaduais de Pernambuco (PE 090, PE 180). Substituição global cega é proibida.",
+      "allow_global_replacement": false
+    },
+    "MAR": {
+      "potential": "MARECHAL",
+      "risk": "Mais de 95% das ocorrências no CNEFE são o substantivo hidrográfico 'Mar' (MAR VERMELHO, MAR AZUL, MAR MEDITERRANEO, MAR DO CARIBE). Substituição cega por MARECHAL criaria falsos positivos graves.",
+      "allow_global_replacement": false
+    },
+    "MAL": {
+      "potential": "MARECHAL",
+      "risk": "Aparece em nomes botânicos e folclóricos como MAL ME QUER, MAL ASSOMBRADO, MAL ACABADO. Seguro apenas se seguido de antropônimo militar (ex: MAL FLORIANO, MAL DEODORO).",
+      "allow_global_replacement": false
+    },
+    "SEN": {
+      "potential": "SENADOR",
+      "risk": "A grande maioria no CNEFE são erros de digitação de recenseador para SEM DENOMINACAO (SEN DENOMINACAO) e SEM NOME (SEN NOME). Não pode ser expandido incondicionalmente para SENADOR.",
+      "allow_global_replacement": false
+    },
+    "D": {
+      "potential": "DOM ou DONA",
+      "risk": "Mais de 98% são letras de quadras/loteamentos (RUA D, RUA D 1, RUA D 2). Apenas 0.2% são Dom Pedro.",
+      "allow_global_replacement": false
+    },
+    "GV": {
+      "potential": "GOVERNADOR VALADARES",
+      "risk": "Na prática cadastral urbana/rural representam códigos de setor ou gleba (GV 1, GV 2, GV 5).",
+      "allow_global_replacement": false
+    }
+  },
+  "false_title_equivalences": [
+    {
+      "title_a": "SANTA",
+      "title_b": "PRINCESA",
+      "reason": "Personagens históricos distintos (ex: Santa Isabel vs Princesa Isabel). Foram identificados 1.570 pares no mesmo município com CEPs distintos comprovando que não são sinônimos."
+    },
+    {
+      "title_a": "SAO",
+      "title_b": "DOM",
+      "reason": "Entidades distintas (ex: São Pedro vs Dom Pedro). Foram identificados 2.388 pares no mesmo município com CEPs distintos."
+    },
+    {
+      "title_a": "SAO",
+      "title_b": "PADRE",
+      "reason": "Entidades distintas (ex: São João vs Padre João). Foram identificados 1.823 pares no mesmo município com CEPs distintos."
+    }
+  ]
+}
